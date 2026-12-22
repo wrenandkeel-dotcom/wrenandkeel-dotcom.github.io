@@ -53,7 +53,7 @@ now=dt.datetime.now(dt.timezone.utc); start=dt.date.fromisoformat(C["inicio"]) i
 for p in P:
     img=O/"pins"/p["img"]; assert img.exists(),p["img"]; assert (O/p["pagina"]/"index.html").exists(),p; assert len(p["titulo"])<=100 and len(p["texto"])<=500
     if not start: continue
-    d=dt.datetime.combine(start+dt.timedelta(p["dia"]),dt.time(9),dt.timezone.utc)
+    d=dt.datetime.combine(start+dt.timedelta(p["dia"]),dt.time(3),dt.timezone.utc)
     if d>now: continue
     link=f'{U}/{p["pagina"]}?p={p["id"]}'; n+=1
     it+=f'<item><title>{e(p["titulo"])}</title><link>{e(link)}</link><guid isPermaLink="false">{p["id"]}</guid><pubDate>{format_datetime(d)}</pubDate><description>{e(p["texto"])}</description><enclosure url="{U}/pins/{p["img"]}" length="{img.stat().st_size}" type="image/png"/></item>\n'
