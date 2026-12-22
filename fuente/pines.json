@@ -40,6 +40,14 @@
   "texto": "Water shut-off, keys, plants, trash day and who to call. Fill in one page for your house sitter and print it. Free, with no sign-up."
  },
  {
+  "id": "g1",
+  "dia": 7,
+  "pagina": "caregiver-information-sheet/",
+  "img": "caregiver-information-sheet-1.png",
+  "titulo": "Caregiver information sheet, free printable",
+  "texto": "Someone is covering for you with your mom or dad? Fill in one page: routine, meals, where the medicine list is, how to help and who to call. Print it or save it as a PDF. Free, with no sign-up."
+ },
+ {
   "id": "s4",
   "dia": 8,
   "pagina": "babysitter-information-sheet/",
@@ -70,6 +78,14 @@
   "img": "house-sitter-instructions-2.png",
   "titulo": "House sitter checklist: before you hand over the keys",
   "texto": "Six things to write down for the house sitter, from the breaker box to trash night. Fill in the free sheet and print it."
+ },
+ {
+  "id": "g2",
+  "dia": 15,
+  "pagina": "caregiver-information-sheet/",
+  "img": "caregiver-information-sheet-2.png",
+  "titulo": "What to tell a caregiver before you leave",
+  "texto": "Six things to write down for whoever looks after your parent, from what they like to be called to when you want a phone call. Fill in the free sheet and print it."
  },
  {
   "id": "p1",

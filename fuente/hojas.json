@@ -1,11 +1,452 @@
 {
-"babysitter-information-sheet":{"nav":"Babysitter","h1":"Babysitter information sheet","title":"Babysitter Information Sheet: Fill In and Print Free","desc":"Fill in one page for the babysitter: phone numbers, bedtime, food, allergies and house rules. Print it or save it as a PDF. Free, no sign-up.","lead":"Everything the sitter would otherwise text you about, on one page. Fill in what you know and print it. Leave a line blank and you can write on it by hand.","paper":"For the babysitter","row":"Phones, bedtime, food, allergies and the rules you care about.",
-"sections":[["Reach us",[["Our names and phones","Maya 555-0142\nChris 555-0117",2],["Where we will be","Dinner at Rosso, 14 Mill Lane",1],["Home by","11:15 pm",1],["If you cannot reach us, call","Dana, my sister, 555-0163",1]]],["The children",[["Names and ages","Ellie, 9\nSam, 6",2],["Allergies and medicines","Ellie: peanuts. Pen is in the red pouch by the door.",2],["What helps when they are upset","Sam likes the blue blanket and the same book twice.",2]]],["Evening",[["Dinner and snacks","Pasta is in the fridge. Two minutes in the microwave.",2],["Bedtime","Sam 7:30, Ellie 8:30",2],["Screens","One show after dinner",1],["Not allowed","Trampoline after dark",1]]],["The house",[["Wi-Fi","Network and guest password",1],["Doors, alarm and keys","Back door sticks. Lift and push.",2],["Flashlight and first aid","Closet under the stairs",1]]]],
-"faq":[["What should a babysitter information sheet include?","Two phone numbers that will be answered, the full address of the house, allergies and medicines, bedtime, food, and what time you will be back. The address matters most in an emergency, because a sitter may not know it by heart."],["Should I write the alarm code on it?","It is safer to tell the sitter in person. A sheet on the fridge can be read by anyone who visits."],["Can I print it empty?","Yes. Leave everything blank and print. Each field becomes a line to write on."]]},
-"house-sitter-instructions":{"nav":"House sitter","h1":"House sitter instructions","title":"House Sitter Instructions Template: Fill In and Print Free","desc":"One page of house sitter instructions: keys, water shut-off, plants, mail, trash day and who to call. Fill in, print or save as PDF. Free, no sign-up.","lead":"You know which valve to turn and which neighbor has a key. Put it on one page before you lock the door.","paper":"For the house sitter","row":"Keys, water, plants, trash day, and who fixes what.",
-"sections":[["Reach us",[["Our names and phones","Maya 555-0142",2],["Away from and until","Saturday 9 to Sunday 17 January",1],["Nearby person with a key","Marcus, no. 14, 555-0117",1]]],["If something breaks",[["Water shut-off","Behind the washing machine, turn right",2],["Breaker box","Hall closet, top shelf",1],["Plumber or handyman we use","Northside, 555-0120",1],["Spend without asking, up to","150",1]]],["Every few days",[["Plants","Kitchen herbs daily. The rest on Wednesday.",2],["Mail and packages","Put it in the blue box",1],["Trash and recycling","Trash out Sunday night, back in Monday",1]]],["Living here",[["Wi-Fi","Network and guest password",1],["Heating and hot water","Leave it at 62 when you go out",2],["Keys, doors and alarm","Top lock needs two turns",2],["Please leave alone","The study, and the gray box",1]]]],
-"faq":[["What should I leave for a house sitter?","Contact details, how to shut off the water, where the breaker box is, who to call for repairs, and an amount they can spend without asking you. Then the routine: plants, mail and trash."],["Where should I keep the sheet?","Somewhere inside the house that cannot be seen from a window, since it says when you are away. Send a photo of it to the sitter as well."],["Can I print it empty?","Yes. Leave everything blank and print. Each field becomes a line to write on."]]},
-"pet-sitter-instructions":{"nav":"Pet sitter","h1":"Pet sitter instructions","title":"Pet Sitter Instructions Template: Fill In and Print Free","desc":"Fill in one page for the pet sitter: feeding, walks, medicines, vet and hiding places. Print it or save it as a PDF. Free, no sign-up.","lead":"Feeding times, the vet, and the place the cat hides. One page for whoever is looking after them.","paper":"For the pet sitter","row":"Feeding, walks, medicines, the vet and hiding places.",
-"sections":[["Reach us",[["Our names and phones","Maya 555-0142",2],["Away from and until","Friday to Monday evening",1],["If you cannot reach us, call","Dana, 555-0163",1]]],["The animals",[["Names and what they look like","Biscuit, brown terrier\nOlive, gray cat",2],["Food: what, how much, when","Biscuit: one cup at 7 am and 6 pm",2],["Never give them","Grapes, onions, chocolate, chicken bones",1]]],["Every day",[["Walks or litter","Two walks. Lead is on the hook by the door.",2],["Habits and hiding places","Olive hides behind the dryer",2],["Doors and gates","Check the side gate is shut",1]]],["Health",[["Vet and phone","Mill Road Animal Hospital, 555-0188",1],["After-hours vet","Number and address",1],["Medicines","Half a tablet with the evening meal",2],["Vet costs we agree to, up to","300, then call us",1]]]],
-"faq":[["What should pet sitter instructions include?","What each animal eats and when, the vet and the after-hours vet, medicines, where they hide, and an amount the sitter can agree to at the vet if you cannot be reached."],["What about the vet's permission?","Many vets like to hear from the owner first. Call before you leave and tell them who will be bringing your pet."],["Can I print it empty?","Yes. Leave everything blank and print. Each field becomes a line to write on."]]}
+"babysitter-information-sheet": {
+"nav": "Babysitter",
+"h1": "Babysitter information sheet",
+"title": "Babysitter Information Sheet: Fill In and Print Free",
+"desc": "Fill in one page for the babysitter: phone numbers, bedtime, food, allergies and house rules. Print it or save it as a PDF. Free, no sign-up.",
+"lead": "Everything the sitter would otherwise text you about, on one page. Fill in what you know and print it. Leave a line blank and you can write on it by hand.",
+"paper": "For the babysitter",
+"row": "Phones, bedtime, food, allergies and the rules you care about.",
+"sections": [
+[
+"Reach us",
+[
+[
+"Our names and phones",
+"Maya 555-0142\nChris 555-0117",
+2
+],
+[
+"Where we will be",
+"Dinner at Rosso, 14 Mill Lane",
+1
+],
+[
+"Home by",
+"11:15 pm",
+1
+],
+[
+"If you cannot reach us, call",
+"Dana, my sister, 555-0163",
+1
+]
+]
+],
+[
+"The children",
+[
+[
+"Names and ages",
+"Ellie, 9\nSam, 6",
+2
+],
+[
+"Allergies and medicines",
+"Ellie: peanuts. Pen is in the red pouch by the door.",
+2
+],
+[
+"What helps when they are upset",
+"Sam likes the blue blanket and the same book twice.",
+2
+]
+]
+],
+[
+"Evening",
+[
+[
+"Dinner and snacks",
+"Pasta is in the fridge. Two minutes in the microwave.",
+2
+],
+[
+"Bedtime",
+"Sam 7:30, Ellie 8:30",
+2
+],
+[
+"Screens",
+"One show after dinner",
+1
+],
+[
+"Not allowed",
+"Trampoline after dark",
+1
+]
+]
+],
+[
+"The house",
+[
+[
+"Wi-Fi",
+"Network and guest password",
+1
+],
+[
+"Doors, alarm and keys",
+"Back door sticks. Lift and push.",
+2
+],
+[
+"Flashlight and first aid",
+"Closet under the stairs",
+1
+]
+]
+]
+],
+"faq": [
+[
+"What should a babysitter information sheet include?",
+"Two phone numbers that will be answered, the full address of the house, allergies and medicines, bedtime, food, and what time you will be back. The address matters most in an emergency, because a sitter may not know it by heart."
+],
+[
+"Should I write the alarm code on it?",
+"It is safer to tell the sitter in person. A sheet on the fridge can be read by anyone who visits."
+],
+[
+"Can I print it empty?",
+"Yes. Leave everything blank and print. Each field becomes a line to write on."
+]
+]
+},
+"house-sitter-instructions": {
+"nav": "House sitter",
+"h1": "House sitter instructions",
+"title": "House Sitter Instructions Template: Fill In and Print Free",
+"desc": "One page of house sitter instructions: keys, water shut-off, plants, mail, trash day and who to call. Fill in, print or save as PDF. Free, no sign-up.",
+"lead": "You know which valve to turn and which neighbor has a key. Put it on one page before you lock the door.",
+"paper": "For the house sitter",
+"row": "Keys, water, plants, trash day, and who fixes what.",
+"sections": [
+[
+"Reach us",
+[
+[
+"Our names and phones",
+"Maya 555-0142",
+2
+],
+[
+"Away from and until",
+"Saturday 9 to Sunday 17 January",
+1
+],
+[
+"Nearby person with a key",
+"Marcus, no. 14, 555-0117",
+1
+]
+]
+],
+[
+"If something breaks",
+[
+[
+"Water shut-off",
+"Behind the washing machine, turn right",
+2
+],
+[
+"Breaker box",
+"Hall closet, top shelf",
+1
+],
+[
+"Plumber or handyman we use",
+"Northside, 555-0120",
+1
+],
+[
+"Spend without asking, up to",
+"150",
+1
+]
+]
+],
+[
+"Every few days",
+[
+[
+"Plants",
+"Kitchen herbs daily. The rest on Wednesday.",
+2
+],
+[
+"Mail and packages",
+"Put it in the blue box",
+1
+],
+[
+"Trash and recycling",
+"Trash out Sunday night, back in Monday",
+1
+]
+]
+],
+[
+"Living here",
+[
+[
+"Wi-Fi",
+"Network and guest password",
+1
+],
+[
+"Heating and hot water",
+"Leave it at 62 when you go out",
+2
+],
+[
+"Keys, doors and alarm",
+"Top lock needs two turns",
+2
+],
+[
+"Please leave alone",
+"The study, and the gray box",
+1
+]
+]
+]
+],
+"faq": [
+[
+"What should I leave for a house sitter?",
+"Contact details, how to shut off the water, where the breaker box is, who to call for repairs, and an amount they can spend without asking you. Then the routine: plants, mail and trash."
+],
+[
+"Where should I keep the sheet?",
+"Somewhere inside the house that cannot be seen from a window, since it says when you are away. Send a photo of it to the sitter as well."
+],
+[
+"Can I print it empty?",
+"Yes. Leave everything blank and print. Each field becomes a line to write on."
+]
+]
+},
+"pet-sitter-instructions": {
+"nav": "Pet sitter",
+"h1": "Pet sitter instructions",
+"title": "Pet Sitter Instructions Template: Fill In and Print Free",
+"desc": "Fill in one page for the pet sitter: feeding, walks, medicines, vet and hiding places. Print it or save it as a PDF. Free, no sign-up.",
+"lead": "Feeding times, the vet, and the place the cat hides. One page for whoever is looking after them.",
+"paper": "For the pet sitter",
+"row": "Feeding, walks, medicines, the vet and hiding places.",
+"sections": [
+[
+"Reach us",
+[
+[
+"Our names and phones",
+"Maya 555-0142",
+2
+],
+[
+"Away from and until",
+"Friday to Monday evening",
+1
+],
+[
+"If you cannot reach us, call",
+"Dana, 555-0163",
+1
+]
+]
+],
+[
+"The animals",
+[
+[
+"Names and what they look like",
+"Biscuit, brown terrier\nOlive, gray cat",
+2
+],
+[
+"Food: what, how much, when",
+"Biscuit: one cup at 7 am and 6 pm",
+2
+],
+[
+"Never give them",
+"Grapes, onions, chocolate, chicken bones",
+1
+]
+]
+],
+[
+"Every day",
+[
+[
+"Walks or litter",
+"Two walks. Lead is on the hook by the door.",
+2
+],
+[
+"Habits and hiding places",
+"Olive hides behind the dryer",
+2
+],
+[
+"Doors and gates",
+"Check the side gate is shut",
+1
+]
+]
+],
+[
+"Health",
+[
+[
+"Vet and phone",
+"Mill Road Animal Hospital, 555-0188",
+1
+],
+[
+"After-hours vet",
+"Number and address",
+1
+],
+[
+"Medicines",
+"Half a tablet with the evening meal",
+2
+],
+[
+"Vet costs we agree to, up to",
+"300, then call us",
+1
+]
+]
+]
+],
+"faq": [
+[
+"What should pet sitter instructions include?",
+"What each animal eats and when, the vet and the after-hours vet, medicines, where they hide, and an amount the sitter can agree to at the vet if you cannot be reached."
+],
+[
+"What about the vet's permission?",
+"Many vets like to hear from the owner first. Call before you leave and tell them who will be bringing your pet."
+],
+[
+"Can I print it empty?",
+"Yes. Leave everything blank and print. Each field becomes a line to write on."
+]
+]
+},
+"caregiver-information-sheet": {
+"nav": "Caregiver",
+"h1": "Caregiver information sheet",
+"title": "Caregiver Information Sheet: Fill In and Print Free",
+"desc": "One page for whoever looks after your parent: routine, medicines, how to help, who to call. Fill in, print or save as PDF. Free, no sign-up.",
+"lead": "You know how they take their tea and which knee hurts. Put it on one page for the person covering your shift.",
+"paper": "For the caregiver",
+"row": "Routine, medicines, how to help, and who to call.",
+"sections": [
+[
+"Reach us",
+[
+[
+"Our names and phones",
+"Ana, daughter, 555-0142\nBen, son, 555-0117",
+2
+],
+[
+"If you cannot reach us, call",
+"Dana, neighbor with a key, 555-0163",
+1
+],
+[
+"Doctor and pharmacy",
+"Dr. Lowe 555-0188, Mill Road Pharmacy 555-0120",
+2
+]
+]
+],
+[
+"The person you are helping",
+[
+[
+"Name, and what they like to be called",
+"Margaret. Call her Peg.",
+1
+],
+[
+"Allergies and conditions to know about",
+"Penicillin. Hard of hearing on the left side.",
+2
+],
+[
+"Glasses, hearing aids, walker",
+"Hearing aids are in the blue dish by the bed",
+2
+]
+]
+],
+[
+"The day",
+[
+[
+"Meals and drinks",
+"Breakfast at 8. Tea with milk, not too hot.",
+2
+],
+[
+"Medicines: where the list is, who gives them",
+"List is on the fridge. Ana fills the box on Sunday.",
+2
+],
+[
+"Rest, visitors and outings",
+"Nap after lunch. Neighbor comes on Tuesday at 3.",
+2
+]
+]
+],
+[
+"How to help",
+[
+[
+"What they do alone",
+"Dressing and washing. Give her time.",
+1
+],
+[
+"Where they need a hand",
+"The two steps to the yard",
+1
+],
+[
+"What helps on a hard day",
+"The radio, or photos from the lake",
+1
+],
+[
+"Call us if you notice",
+"She skips a meal, seems confused, or falls",
+2
+]
+]
+]
+],
+"faq": [
+[
+"What should a caregiver information sheet include?",
+"Two phone numbers, the address of the house, allergies, the doctor and the pharmacy, meals, and what the person can do without help. Add what you want to be called about, so the caregiver does not have to guess."
+],
+[
+"Should I copy the medicine list onto it?",
+"Keep one list, the one from the doctor or pharmacist, and write where it is. Two copies can end up saying different things. This sheet does not replace medical instructions."
+],
+[
+"Can I print it empty?",
+"Yes. Leave everything blank and print. Each field becomes a line to write on."
+]
+]
+}
 }
