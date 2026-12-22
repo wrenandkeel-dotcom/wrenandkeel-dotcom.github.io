@@ -47,3 +47,6 @@ fieldset{border:0;padding:0;margin-bottom:30px}legend{font-size:22px;font-weight
 .res table{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}.res :is(th,td){text-align:right;padding:10px 0 10px 8px;border-top:1px solid #B9C6C1;font-weight:500}.res th:first-child{text-align:left;padding-left:0;font-weight:700;overflow-wrap:anywhere}.res tr:first-child th{border:0;color:var(--soft);font-weight:500}
 .keep input[type=radio]{accent-color:var(--spruce)}
 @media(max-width:860px){.rep{grid-template-columns:minmax(0,1fr)}.p,form:not(.inc) .p{grid-template-columns:1fr 1fr}.p .name{grid-column:1/-1}}
+/* sucesion */
+.est form:not(.inc) .p{grid-template-columns:repeat(2,1fr)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;align-items:end}
+@media(max-width:860px){.est .p .name{grid-column:auto}}

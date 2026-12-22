@@ -24,6 +24,14 @@
   "texto": "One of you pays, another drives to every appointment. Count both the money and the hours and see a fair share for each sibling. Free calculator, no sign-up."
  },
  {
+  "id": "e1",
+  "dia": 5,
+  "pagina": "sibling-house-buyout-calculator/",
+  "img": "sibling-house-buyout-calculator-1.png",
+  "titulo": "Sibling buyout calculator for an inherited house",
+  "texto": "One of you keeps the house, the others get their share in money. Add up the house, the accounts and what each of you already paid, and see who puts in and who receives. Free, no sign-up. It is arithmetic, not legal advice."
+ },
+ {
   "id": "s3",
   "dia": 6,
   "pagina": "house-sitter-instructions/",
