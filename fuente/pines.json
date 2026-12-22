@@ -1,0 +1,106 @@
+[
+ {
+  "id": "s1",
+  "dia": 0,
+  "pagina": "babysitter-information-sheet/",
+  "img": "babysitter-information-sheet-1.png",
+  "titulo": "Babysitter information sheet, free printable",
+  "texto": "Fill in one page for the babysitter: phone numbers, bedtime, food, allergies and house rules. Print it or save it as a PDF. Free, with no sign-up."
+ },
+ {
+  "id": "s2",
+  "dia": 2,
+  "pagina": "pet-sitter-instructions/",
+  "img": "pet-sitter-instructions-1.png",
+  "titulo": "Pet sitter instructions template, free printable",
+  "texto": "Feeding times, walks, medicines, the vet and where the cat hides. Fill in one page for the pet sitter and print it. Free, with no sign-up."
+ },
+ {
+  "id": "c1",
+  "dia": 4,
+  "pagina": "split-parent-care-costs/",
+  "img": "split-parent-care-costs-1.png",
+  "titulo": "How to split parent care costs between siblings",
+  "texto": "One of you pays, another drives to every appointment. Count both the money and the hours and see a fair share for each sibling. Free calculator, no sign-up."
+ },
+ {
+  "id": "s3",
+  "dia": 6,
+  "pagina": "house-sitter-instructions/",
+  "img": "house-sitter-instructions-1.png",
+  "titulo": "House sitter instructions template, free printable",
+  "texto": "Water shut-off, keys, plants, trash day and who to call. Fill in one page for your house sitter and print it. Free, with no sign-up."
+ },
+ {
+  "id": "s4",
+  "dia": 8,
+  "pagina": "babysitter-information-sheet/",
+  "img": "babysitter-information-sheet-2.png",
+  "titulo": "What to tell the babysitter before you go",
+  "texto": "Five things to leave in writing for the sitter, starting with the address of your own house. Fill in the free sheet and print it."
+ },
+ {
+  "id": "c2",
+  "dia": 10,
+  "pagina": "split-parent-care-costs/",
+  "img": "split-parent-care-costs-2.png",
+  "titulo": "Agree on these before splitting a parent's care costs",
+  "texto": "Five things to settle with your siblings first, from what an hour of care is worth to when you will look at it again. Then try the free calculator."
+ },
+ {
+  "id": "s5",
+  "dia": 12,
+  "pagina": "pet-sitter-instructions/",
+  "img": "pet-sitter-instructions-2.png",
+  "titulo": "What your pet sitter should know before you leave",
+  "texto": "The vet, the after-hours vet, the food they must never have and the gate to check. Fill in one free page and print it."
+ },
+ {
+  "id": "s6",
+  "dia": 14,
+  "pagina": "house-sitter-instructions/",
+  "img": "house-sitter-instructions-2.png",
+  "titulo": "House sitter checklist: before you hand over the keys",
+  "texto": "Six things to write down for the house sitter, from the breaker box to trash night. Fill in the free sheet and print it."
+ },
+ {
+  "id": "p1",
+  "dia": 16,
+  "pagina": "household-handover/",
+  "img": "pin-1.png",
+  "titulo": "Could someone run your home for a week?",
+  "texto": "A household emergency binder for Excel and Google Sheets. Enter what you know and it fills in the two pages someone else would need first."
+ },
+ {
+  "id": "p2",
+  "dia": 18,
+  "pagina": "household-handover/",
+  "img": "pin-2.png",
+  "titulo": "8 things only one of you knows about your home",
+  "texto": "Which account pays the mortgage, where the water shuts off, who to call at work. Go through this list together, then write the answers down."
+ },
+ {
+  "id": "p3",
+  "dia": 20,
+  "pagina": "household-handover/",
+  "img": "pin-3.png",
+  "titulo": "How to write down the invisible work at home",
+  "texto": "List each household job, who does it and who else could. The jobs nobody else can do stand out. Part of the Household Handover workbook."
+ },
+ {
+  "id": "p4",
+  "dia": 22,
+  "pagina": "household-handover/",
+  "img": "pin-4.png",
+  "titulo": "What is missing from your emergency binder?",
+  "texto": "A blank phone number or a passport close to its date shows up in the Gaps list. Close a gap and it goes away. For Excel and Google Sheets."
+ },
+ {
+  "id": "p5",
+  "dia": 24,
+  "pagina": "household-handover/",
+  "img": "pin-5.png",
+  "titulo": "An emergency binder you can finish in three sittings",
+  "texto": "First who, then what keeps going, then where things are. A household workbook for Excel and Google Sheets, with a printable version."
+ }
+]
