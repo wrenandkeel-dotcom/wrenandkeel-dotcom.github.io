@@ -14,14 +14,15 @@ nav .b{display:flex;gap:10px;align-items:center;font-weight:750;margin-right:aut
 .lead{font-size:20px;line-height:1.45;max-width:46ch;margin-top:18px}.top .lead{color:#DCE9E4}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;background:var(--mar);color:var(--ink);font:750 17px/1.2 SG,system-ui,sans-serif;padding:13px 24px;border-radius:10px;text-decoration:none;border:0;cursor:pointer}
 .btn:hover{background:#FFC857}.btn.alt{background:transparent;border:2px solid currentColor}.btn[aria-disabled]{cursor:default;background:#F7DDA3}
-:is(a,button,input,textarea,summary,select):focus-visible{outline:3px solid var(--mar);outline-offset:3px}
+:is(a,button,input,textarea,summary,select):focus-visible{outline:3px solid var(--spruce);outline-offset:3px}:is(.top,footer) :focus-visible{outline-color:var(--mar)}main:focus{outline:0}p,.note{text-wrap:pretty}
+.skip{position:absolute;left:16px;top:-100px;z-index:9;background:#fff;color:var(--ink);font-weight:700;padding:12px 18px;border-radius:8px}.top .skip:focus{top:12px;outline-color:var(--mar)}@media print{.skip{display:none}}
 .s{padding-block:76px}.two{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center}
 .two p,.s>p{color:var(--soft);max-width:58ch;margin-top:14px}.shot{border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .rows{list-style:none;padding:0;margin-top:30px;border-bottom:1px solid var(--line)}.rows a{display:grid;grid-template-columns:4fr 7fr auto;gap:28px;align-items:baseline;border-top:1px solid var(--line);padding-block:22px;text-decoration:none}
 .rows a:hover h3{text-decoration:underline;text-underline-offset:4px}.rows span{color:var(--soft)}.rows b{white-space:nowrap}
 .hand{background:var(--mar)}.hand .two{align-items:end}.hand p{color:var(--ink)}
 footer{background:var(--spruce);color:#DCE9E4;font-size:15px}footer .w{padding-block:32px;display:flex;flex-wrap:wrap;gap:8px 28px}footer a{padding-block:6px}
-details{border-top:1px solid var(--line);padding-block:16px}summary{font-weight:700;cursor:pointer;min-height:32px}details p{color:var(--soft);margin-top:8px;max-width:64ch}
+details{border-top:1px solid var(--line);padding-block:10px}summary{font-weight:700;cursor:pointer;min-height:44px;padding-block:8px}details p{color:var(--soft);margin-top:8px;max-width:64ch}
 /* herramienta */
 .tool{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:start;padding-block:40px 80px}
 fieldset{border:0;padding:0;margin-bottom:30px}legend{font-size:22px;font-weight:780;letter-spacing:-.02em;margin-bottom:6px;padding:0}
@@ -64,3 +65,8 @@ blockquote{margin:16px 0 0;background:var(--mist);border-radius:18px 18px 18px 4
 footer .idx{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;padding-block:44px 12px}.idx a{display:block;padding:7px 0;text-decoration:none}.idx a:hover{text-decoration:underline}.idx b{display:block;color:#fff;margin-bottom:4px}
 @media(max-width:860px){footer .idx{grid-template-columns:1fr 1fr}}@media(max-width:380px){.hol{grid-template-columns:1fr}}
 @media print{.turp>footer,.turp nav,.turp form,.turp .nop,.turp .note,.turp #acts,.turp #todo{display:none!important}.turp .top{background:none;color:var(--ink)}.turp .top .lead{display:none}.turp .top div{padding-block:0!important}.turp h1{font-size:30px}.turp .tool,.turp .side{display:block;position:static;padding:0}.turp .res{background:none;padding:0}.turp .turnos{columns:2;column-gap:34px}.turp .turnos li{break-inside:avoid}.turp .turnos div{font-size:12px;padding:3px 0}.turp .turnos .mes{font-size:12px;margin-top:8px}.turp .big{font-size:18px}.turp .res table{font-size:12px;margin-top:8px}.turp .res :is(th,td){padding:3px 0}}
+/* informe de las calculadoras */
+.res .acts{margin:22px 0 0}.si{border-top:1px solid #B9C6C1;margin-top:20px}.res .si h3{margin-top:16px}.si p{margin-top:8px;font-size:16px;overflow-wrap:anywhere}.solo{display:none}.res .btn.alt{border-color:var(--spruce)}
+@media print{.calc>footer,.calc nav,.calc form,.calc main>section,.calc .side>.note,.calc .acts,.calc #copied{display:none!important}.calc .top{background:none;color:var(--ink)}.calc .top .lead{display:none}.calc .top div{padding-block:0!important}.calc h1{font-size:28px}.calc .tool,.calc .side{display:block;position:static;padding:0}.calc .res{background:none;padding:12px 0 0}.calc .solo,.calc #out .note{display:block!important}.calc .big{font-size:21px}.calc .si{break-inside:avoid}}
+/* zonas de toque */
+@media(max-width:860px){footer a{display:inline-flex;align-items:center;min-height:44px}.idx a{display:flex}}
