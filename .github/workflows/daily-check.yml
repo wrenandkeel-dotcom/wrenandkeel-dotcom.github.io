@@ -1,0 +1,35 @@
+name: Daily check
+on:
+  schedule: [{ cron: "47 12 * * *" }]
+  workflow_dispatch:
+permissions: { contents: write, issues: write, actions: write }
+concurrency: { group: check }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 fuente/check.py
+      - name: Publish again if today’s pin is missing, then check once more
+        run: |
+          if [ "$(jq .stale result.json)" = true ]; then
+            gh workflow run publicar.yml; sleep 240; python3 fuente/check.py; fi
+      - name: Open, update or close one alert
+        run: |
+          n=$(gh issue list --label check --state open --json number -q '.[0].number')
+          msg=$(jq -r '(.bad+.soft)|map("- "+.)|join("\n")' result.json)
+          { echo "## $(jq -r .date result.json)"; if [ -n "$msg" ]; then echo "$msg"; else echo "All good"; fi; jq -r '.info|to_entries|map("- \(.key): \(.value)")|.[]' result.json; } >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$msg" ]; then
+            gh label create check --force >/dev/null
+            if [ -z "$n" ]; then gh issue create --title "Site check needs a look" --label check --body "$msg"
+            elif [ "$(gh issue view "$n" --json body -q .body)" != "$msg" ]; then gh issue edit "$n" --body "$msg"; gh issue comment "$n" --body "$msg"; fi
+          elif [ -n "$n" ]; then gh issue close "$n" --comment "Back to normal."; fi
+      - name: Keep a weekly record
+        run: |
+          if [ "$(date -u +%u)" = 1 ] || [ ! -f fuente/log.jsonl ]; then
+            jq -c . result.json >> fuente/log.jsonl
+            git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add fuente/log.jsonl; git commit -m "Weekly check record"; git pull --rebase; git push; fi
+      - run: test "$(jq '.bad|length' result.json)" = 0
