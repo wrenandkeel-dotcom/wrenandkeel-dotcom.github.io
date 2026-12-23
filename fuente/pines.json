@@ -56,6 +56,14 @@
   "texto": "Water shut-off, keys, plants, trash day and who to call. Fill in one page for your house sitter and print it. Free, with no sign-up."
  },
  {
+  "id": "tu1",
+  "dia": 6,
+  "pagina": "care-visit-schedule/",
+  "img": "tu1.png",
+  "titulo": "Family care schedule: who visits Mom this weekend?",
+  "texto": "Add your names and a start date. The schedule shares out weekends and holidays between siblings for a whole year, and goes into your calendar. Free, with no sign-up."
+ },
+ {
   "id": "g1",
   "dia": 7,
   "pagina": "caregiver-information-sheet/",
@@ -88,6 +96,14 @@
   "texto": "Five things to settle with your siblings first, from what an hour of care is worth to when you will look at it again. Then try the free calculator."
  },
  {
+  "id": "pr1",
+  "dia": 10,
+  "pagina": "could-someone-run-your-home/",
+  "img": "pr1.png",
+  "titulo": "Could someone else run your home? Ten questions",
+  "texto": "Turn off the water, pay the bills, pick up the kids. Answer ten questions and see what to write down first. Free, and your answers stay on your device."
+ },
+ {
   "id": "a3",
   "dia": 11,
   "pagina": "emergency-binder-checklist/",
@@ -104,6 +120,14 @@
   "texto": "The vet, the after-hours vet, the food they must never have and the gate to check. Fill in one free page and print it."
  },
  {
+  "id": "r1",
+  "dia": 12,
+  "pagina": "yearly-household-bills-and-renewals/",
+  "img": "r1.png",
+  "titulo": "Yearly household bills list, month by month",
+  "texto": "Property tax, registration, insurance, memberships. A list to go through with your last twelve months of statements. Tick it off or print it."
+ },
+ {
   "id": "m1",
   "dia": 13,
   "pagina": "mental-load-list/",
@@ -118,6 +142,14 @@
   "img": "house-sitter-instructions-2.png",
   "titulo": "House sitter checklist: before you hand over the keys",
   "texto": "Six things to write down for the house sitter, from the breaker box to trash night. Fill in the free sheet and print it."
+ },
+ {
+  "id": "q1",
+  "dia": 14,
+  "pagina": "ask-siblings-for-help-with-parents/",
+  "img": "q1.png",
+  "titulo": "How to ask siblings for help with aging parents",
+  "texto": "Messages you can copy and change, with a job, a day and how long it takes. Including what to say when the answer is no. Free, with no sign-up."
  },
  {
   "id": "g2",
@@ -238,5 +270,165 @@
   "img": "p6.png",
   "titulo": "Which bills are not automatic? A list for your binder",
   "texto": "Mark every bill somebody pays by hand and who else could pay it. One section of the free household emergency binder checklist."
+ },
+ {
+  "id": "w1",
+  "dia": 30,
+  "pagina": "who-runs-the-house-while-you-are-away/",
+  "img": "w1.png",
+  "titulo": "Household handover checklist before a trip or hospital stay",
+  "texto": "What to do two weeks before, three days before and the night before, so someone else can run the house. Free to print."
+ },
+ {
+  "id": "tu2",
+  "dia": 31,
+  "pagina": "care-visit-schedule/",
+  "img": "tu2.png",
+  "titulo": "How siblings can take turns with holidays",
+  "texto": "Each holiday goes to a different person and moves on by one the next year. Set it up once for the whole family. Free holiday rotation for siblings."
+ },
+ {
+  "id": "a5x",
+  "dia": 32,
+  "pagina": "emergency-binder-checklist/",
+  "img": "a5.png",
+  "titulo": "Emergency binder: answer these before anyone has to ask",
+  "texto": "Where the insurance card is, who pays the electric bill, how to turn off the water. A free checklist in the order someone would need it."
+ },
+ {
+  "id": "q2",
+  "dia": 33,
+  "pagina": "ask-siblings-for-help-with-parents/",
+  "img": "q2.png",
+  "titulo": "Long-distance caregiving: six jobs for a faraway sibling",
+  "texto": "Pharmacy calls, claims, grocery orders. Care can travel. Copy a message to ask for one of them today."
+ },
+ {
+  "id": "hs2",
+  "dia": 34,
+  "pagina": "house-sitter-instructions/",
+  "img": "hs2.png",
+  "titulo": "House sitter schedule for a week away",
+  "texto": "Plants, bins, mail and packages, day by day. Fill in one page for your house sitter and print it. Free, with no sign-up."
+ },
+ {
+  "id": "r2",
+  "dia": 35,
+  "pagina": "yearly-household-bills-and-renewals/",
+  "img": "r2.png",
+  "titulo": "Turn yearly bills into one monthly number",
+  "texto": "Add up what you pay once a year and divide by twelve. Here is a list so that you do not miss any. Example figures."
+ },
+ {
+  "id": "n2",
+  "dia": 36,
+  "pagina": "babysitter-information-sheet/",
+  "img": "n2.png",
+  "titulo": "New babysitter? Five things to show them first",
+  "texto": "The door that sticks, first aid, allergy medicine, bedtime books and your number. Then leave it all on one free page."
+ },
+ {
+  "id": "m3",
+  "dia": 37,
+  "pagina": "mental-load-list/",
+  "img": "m3.png",
+  "titulo": "Mental load: how to hand over a job for good",
+  "texto": "When it happens, how it is done, and what goes wrong if it is missed. Three lines for each job. Free list of forty to start with."
+ },
+ {
+  "id": "g4",
+  "dia": 38,
+  "pagina": "caregiver-information-sheet/",
+  "img": "g4.png",
+  "titulo": "Caregiver daily routine: a normal day, hour by hour",
+  "texto": "Write down a normal day so that whoever covers for you can keep it going. Free caregiver sheet to fill in and print. The example is made up."
+ },
+ {
+  "id": "w2",
+  "dia": 39,
+  "pagina": "who-runs-the-house-while-you-are-away/",
+  "img": "w2.png",
+  "titulo": "What to leave ready the night before you travel",
+  "texto": "Sheets on the table, bags by the door, one message to say who is in charge. A free handover checklist for the house."
+ },
+ {
+  "id": "c4",
+  "dia": 40,
+  "pagina": "split-parent-care-costs/",
+  "img": "c4.png",
+  "titulo": "What counts as an hour of caring for a parent?",
+  "texto": "Driving, waiting rooms, calls on hold. Agree on it together, then see a fair split of money and hours. Free calculator."
+ },
+ {
+  "id": "p7",
+  "dia": 41,
+  "pagina": "pet-sitter-instructions/",
+  "img": "p7.png",
+  "titulo": "Pet information card for the sitter",
+  "texto": "Food, fears, habits and the vet. Fill in one page for each pet and print it. Free pet sitter template. Olive is made up."
+ },
+ {
+  "id": "b3",
+  "dia": 42,
+  "pagina": "family-meeting-about-parent-care/",
+  "img": "b3.png",
+  "titulo": "What to send before a family meeting about a parent",
+  "texto": "One short message the day before makes the call easier. Then follow a free 30-minute agenda."
+ },
+ {
+  "id": "pr2",
+  "dia": 43,
+  "pagina": "could-someone-run-your-home/",
+  "img": "pr2.png",
+  "titulo": "Could they find the water shut-off without you?",
+  "texto": "Water, breakers, gas, flashlight. Ask someone at home to point to each one. Then take the free two-minute check."
+ },
+ {
+  "id": "tu3",
+  "dia": 44,
+  "pagina": "care-visit-schedule/",
+  "img": "tu3.png",
+  "titulo": "Sharing care when one sibling lives far away",
+  "texto": "Weekends for whoever lives nearby, holidays for whoever flies in. Set who does what and share the schedule with a link. Free."
+ },
+ {
+  "id": "a6",
+  "dia": 45,
+  "pagina": "emergency-binder-checklist/",
+  "img": "a6.png",
+  "titulo": "Five photos to take tonight for your emergency binder",
+  "texto": "Insurance cards, shut-off, medicine labels, breaker box and the spare key spot. Then finish the rest with a free checklist."
+ },
+ {
+  "id": "q3",
+  "dia": 46,
+  "pagina": "ask-siblings-for-help-with-parents/",
+  "img": "q3.png",
+  "titulo": "When your sibling says no to helping",
+  "texto": "Offer three open jobs and let them choose one. More messages to copy, for rides, money and weekends off."
+ },
+ {
+  "id": "r3",
+  "dia": 47,
+  "pagina": "yearly-household-bills-and-renewals/",
+  "img": "r3.png",
+  "titulo": "Keep track of free trials and renewals",
+  "texto": "Put every renewal on one list, with a date, an amount and whether it pays itself. Free list to print."
+ },
+ {
+  "id": "e3",
+  "dia": 48,
+  "pagina": "sibling-house-buyout-calculator/",
+  "img": "e3.png",
+  "titulo": "Before you agree on a price for an inherited house",
+  "texto": "Value, mortgage, what each of you already paid. Then see what a buyout would look like. Free calculator. Not legal advice."
+ },
+ {
+  "id": "w3",
+  "dia": 49,
+  "pagina": "who-runs-the-house-while-you-are-away/",
+  "img": "w3.png",
+  "titulo": "Two questions to ask when you get home",
+  "texto": "What they had to text you about, and what they had to work out alone. Each answer is a line missing from your notes."
  }
 ]

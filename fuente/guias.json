@@ -5,7 +5,8 @@
   "h1": "What goes in a household emergency binder",
   "lead": "Start with what someone would need on the first day. The deeds and policies can wait until next weekend.",
   "row": "Six sections, in the order they would be needed",
-  "img": "a1.png", "cta": "home"
+  "img": "a1.png",
+  "cta": "home"
  },
  "family-meeting-about-parent-care": {
   "title": "Family Meeting About a Parent's Care: a 30-Minute Agenda",
@@ -13,7 +14,8 @@
   "h1": "A 30-minute family meeting about a parent’s care",
   "lead": "One call, six items, and everyone hangs up knowing what is theirs.",
   "row": "Six items, thirty minutes, for siblings",
-  "img": "b1.png", "cta": "care"
+  "img": "b1.png",
+  "cta": "care"
  },
  "mental-load-list": {
   "title": "Mental Load List: 40 Household Jobs Nobody Sees (Printable)",
@@ -21,6 +23,34 @@
   "h1": "The mental load, written down",
   "lead": "Forty jobs that usually live in one person’s head. Go through them together and mark the ones only one of you could do.",
   "row": "Forty jobs to go through together",
-  "img": "m1.png", "cta": "home"
+  "img": "m1.png",
+  "cta": "home"
+ },
+ "ask-siblings-for-help-with-parents": {
+  "title": "How to Ask Siblings for Help With Aging Parents: Messages to Copy",
+  "desc": "Messages you can copy to ask a brother or sister for help with a parent: rides, money, a weekend off, and what to say when the answer is no.",
+  "h1": "How to ask your siblings for help",
+  "lead": "Five messages to copy and change, for a parent who needs more than one of you.",
+  "row": "Messages to copy, with a job and a day in each",
+  "img": "q1.png",
+  "cta": "care"
+ },
+ "who-runs-the-house-while-you-are-away": {
+  "title": "Who Runs the House While You Are Away? A Handover Checklist",
+  "desc": "A checklist for handing over the house before a hospital stay or a long trip: two weeks before, three days before and the night before. Free to print.",
+  "h1": "Who runs the house while you are away?",
+  "lead": "For a hospital stay, a long trip or two weeks with a newborn. What to hand over, and when.",
+  "row": "Two weeks before, three days before, the night before",
+  "img": "w1.png",
+  "cta": "home"
+ },
+ "yearly-household-bills-and-renewals": {
+  "title": "Yearly Household Bills Checklist: Renewals You Forget",
+  "desc": "A checklist of household bills and renewals that come once a year, and how to turn them into one monthly number. Free to tick or print.",
+  "h1": "The bills that come once a year",
+  "lead": "Go through your last twelve months once. Next year none of these will catch you out.",
+  "row": "Renewals, taxes and memberships in one list",
+  "img": "r1.png",
+  "cta": "home"
  }
 }

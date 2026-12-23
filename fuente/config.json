@@ -9,5 +9,18 @@
  "pinterest": "7d88f9160793ce3bd073648918471d4c",
  "indexnow": "cb6f3410124ffe79e250ee4afaf52ba1",
  "espera": "https://wrenkeel.gumroad.com/l/household-handover",
- "espera2": "https://wrenkeel.gumroad.com/l/shared-care-ledger"
+ "espera2": "https://wrenkeel.gumroad.com/l/shared-care-ledger",
+ "mod": {
+  "*": "2026-12-22",
+  "": "2026-12-23",
+  "emergency-binder-checklist": "2026-12-23",
+  "family-meeting-about-parent-care": "2026-12-23",
+  "mental-load-list": "2026-12-23",
+  "ask-siblings-for-help-with-parents": "2026-12-23",
+  "who-runs-the-house-while-you-are-away": "2026-12-23",
+  "yearly-household-bills-and-renewals": "2026-12-23",
+  "care-visit-schedule": "2026-12-23",
+  "could-someone-run-your-home": "2026-12-23",
+  "sibling-house-buyout-calculator": "2026-12-23"
+ }
 }
