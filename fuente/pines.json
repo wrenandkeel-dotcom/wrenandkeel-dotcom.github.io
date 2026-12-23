@@ -8,12 +8,28 @@
   "texto": "Fill in one page for the babysitter: phone numbers, bedtime, food, allergies and house rules. Print it or save it as a PDF. Free, with no sign-up."
  },
  {
+  "id": "a1",
+  "dia": 1,
+  "pagina": "emergency-binder-checklist/",
+  "img": "a1.png",
+  "titulo": "Household emergency binder checklist, free printable",
+  "texto": "Six sections in the order someone would need them, from the first day to the jobs only you do. Tick it off on screen or print it. Free, with no sign-up."
+ },
+ {
   "id": "s2",
   "dia": 2,
   "pagina": "pet-sitter-instructions/",
   "img": "pet-sitter-instructions-1.png",
   "titulo": "Pet sitter instructions template, free printable",
   "texto": "Feeding times, walks, medicines, the vet and where the cat hides. Fill in one page for the pet sitter and print it. Free, with no sign-up."
+ },
+ {
+  "id": "b1",
+  "dia": 3,
+  "pagina": "family-meeting-about-parent-care/",
+  "img": "b1.png",
+  "titulo": "Family meeting agenda for siblings caring for a parent",
+  "texto": "Six items in thirty minutes: how they are, what needs doing, who can take what, the money, the backup and the next date. Free to print."
  },
  {
   "id": "c1",
@@ -56,6 +72,14 @@
   "texto": "Five things to leave in writing for the sitter, starting with the address of your own house. Fill in the free sheet and print it."
  },
  {
+  "id": "n1",
+  "dia": 9,
+  "pagina": "babysitter-information-sheet/",
+  "img": "n1.png",
+  "titulo": "Leaving the baby with grandparents? What to write down",
+  "texto": "What calms them, nap times, food, the doctor and when to call you. Fill in one free page and leave it on the fridge."
+ },
+ {
   "id": "c2",
   "dia": 10,
   "pagina": "split-parent-care-costs/",
@@ -64,12 +88,28 @@
   "texto": "Five things to settle with your siblings first, from what an hour of care is worth to when you will look at it again. Then try the free calculator."
  },
  {
+  "id": "a3",
+  "dia": 11,
+  "pagina": "emergency-binder-checklist/",
+  "img": "a3.png",
+  "titulo": "How to start an emergency binder tonight",
+  "texto": "Begin with a single page: two people to call, school pickup, medicines, the vet and work. The free checklist has the rest for another day."
+ },
+ {
   "id": "s5",
   "dia": 12,
   "pagina": "pet-sitter-instructions/",
   "img": "pet-sitter-instructions-2.png",
   "titulo": "What your pet sitter should know before you leave",
   "texto": "The vet, the after-hours vet, the food they must never have and the gate to check. Fill in one free page and print it."
+ },
+ {
+  "id": "m1",
+  "dia": 13,
+  "pagina": "mental-load-list/",
+  "img": "m1.png",
+  "titulo": "Mental load list: 40 household jobs to go through together",
+  "texto": "Refills, renewals, permission slips, the shoes that got too small. Tick the ones only one of you could do today. Free to print."
  },
  {
   "id": "s6",
@@ -96,12 +136,28 @@
   "texto": "A household emergency binder for Excel and Google Sheets. Enter what you know and it fills in the two pages someone else would need first."
  },
  {
+  "id": "c3",
+  "dia": 17,
+  "pagina": "split-parent-care-costs/",
+  "img": "c1b.png",
+  "titulo": "Splitting elder care: what changes when you count hours",
+  "texto": "One sibling pays, another gives the time. Put a value on an hour and see each fair share. Example figures. Free calculator, no sign-up."
+ },
+ {
   "id": "p2",
   "dia": 18,
   "pagina": "household-handover/",
   "img": "pin-2.png",
   "titulo": "8 things only one of you knows about your home",
   "texto": "Which account pays the mortgage, where the water shuts off, who to call at work. Go through this list together, then write the answers down."
+ },
+ {
+  "id": "a2",
+  "dia": 19,
+  "pagina": "emergency-binder-checklist/",
+  "img": "a2.png",
+  "titulo": "Emergency binder: what to write instead of passwords",
+  "texto": "Leave the passwords out. Write down which password manager you use, who has emergency access and where the phone passcode is kept."
  },
  {
   "id": "p3",
@@ -112,6 +168,14 @@
   "texto": "List each household job, who does it and who else could. The jobs nobody else can do stand out. Part of the Household Handover workbook."
  },
  {
+  "id": "h1",
+  "dia": 21,
+  "pagina": "house-sitter-instructions/",
+  "img": "h1x.png",
+  "titulo": "What a house sitter should find when the lights go out",
+  "texto": "Breaker box, flashlight, water and gas shut-off, spare key. Fill in where each one is on a free page and print it."
+ },
+ {
   "id": "p4",
   "dia": 22,
   "pagina": "household-handover/",
@@ -120,11 +184,59 @@
   "texto": "A blank phone number or a passport close to its date shows up in the Gaps list. Close a gap and it goes away. For Excel and Google Sheets."
  },
  {
+  "id": "m2",
+  "dia": 23,
+  "pagina": "mental-load-list/",
+  "img": "m2.png",
+  "titulo": "How to hand over a household job for good",
+  "texto": "When it happens, how it is done and what goes wrong if it is missed. Three lines per job, and forty jobs to choose from. Free list."
+ },
+ {
   "id": "p5",
   "dia": 24,
   "pagina": "household-handover/",
   "img": "pin-5.png",
   "titulo": "An emergency binder you can finish in three sittings",
   "texto": "First who, then what keeps going, then where things are. A household workbook for Excel and Google Sheets, with a printable version."
+ },
+ {
+  "id": "b2",
+  "dia": 25,
+  "pagina": "family-meeting-about-parent-care/",
+  "img": "b2.png",
+  "titulo": "How to ask siblings for help with an aging parent",
+  "texto": "Ask for one thing with a day attached. The free agenda gets everyone through who does what, the money and the next date in thirty minutes."
+ },
+ {
+  "id": "t1",
+  "dia": 26,
+  "pagina": "pet-sitter-instructions/",
+  "img": "t1.png",
+  "titulo": "Dog sitter schedule: a day, written down",
+  "texto": "Meals, walks, tablets and where they hide, hour by hour. Fill in the free pet sitter page and print it."
+ },
+ {
+  "id": "e2",
+  "dia": 27,
+  "pagina": "sibling-house-buyout-calculator/",
+  "img": "e2.png",
+  "titulo": "Inherited house: what each sibling gets in a buyout",
+  "texto": "A worked example with a $300,000 house and three siblings. Put in your own figures and see who pays and who receives. Arithmetic, not legal advice."
+ },
+ {
+  "id": "g3",
+  "dia": 28,
+  "pagina": "caregiver-information-sheet/",
+  "img": "g3.png",
+  "titulo": "Useful things to tell a caregiver about your mom",
+  "texto": "Which side she hears on, what she will say about lunch, what helps on a hard day and when to call you. Free page to fill in."
+ },
+ {
+  "id": "a4",
+  "dia": 29,
+  "pagina": "emergency-binder-checklist/",
+  "img": "p6.png",
+  "titulo": "Which bills are not automatic? A list for your binder",
+  "texto": "Mark every bill somebody pays by hand and who else could pay it. One section of the free household emergency binder checklist."
  }
 ]

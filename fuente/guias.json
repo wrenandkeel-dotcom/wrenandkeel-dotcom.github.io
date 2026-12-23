@@ -1,0 +1,26 @@
+{
+ "emergency-binder-checklist": {
+  "title": "Household Emergency Binder Checklist (Free, Printable)",
+  "desc": "What to put in a household emergency binder, in the order someone would need it. Tick it off on screen or print it. Free, no sign-up.",
+  "h1": "What goes in a household emergency binder",
+  "lead": "Start with what someone would need on the first day. The deeds and policies can wait until next weekend.",
+  "row": "Six sections, in the order they would be needed",
+  "img": "a1.png", "cta": "home"
+ },
+ "family-meeting-about-parent-care": {
+  "title": "Family Meeting About a Parent's Care: a 30-Minute Agenda",
+  "desc": "A 30-minute agenda for siblings sharing the care of a parent: what needs doing, who can do what, the money and the next date. Free to print.",
+  "h1": "A 30-minute family meeting about a parent’s care",
+  "lead": "One call, six items, and everyone hangs up knowing what is theirs.",
+  "row": "Six items, thirty minutes, for siblings",
+  "img": "b1.png", "cta": "care"
+ },
+ "mental-load-list": {
+  "title": "Mental Load List: 40 Household Jobs Nobody Sees (Printable)",
+  "desc": "Forty household jobs that live in one person's head, grouped so you can go through them together. Tick, talk, print. Free, no sign-up.",
+  "h1": "The mental load, written down",
+  "lead": "Forty jobs that usually live in one person’s head. Go through them together and mark the ones only one of you could do.",
+  "row": "Forty jobs to go through together",
+  "img": "m1.png", "cta": "home"
+ }
+}
