@@ -1,0 +1,50 @@
+{
+"hoja-para-cuidadores": {
+"en": "caregiver-information-sheet",
+"h1": "Hoja para quien cuida a su mamá o papá",
+"title": "Hoja de información para cuidadores: gratis, en español e inglés",
+"desc": "Una página para quien cuida a su mamá o papá: rutina, medicinas, cómo ayudar y a quién llamar. En español, con los títulos también en inglés. Gratis y sin registro.",
+"lead": "Usted sabe cómo le gusta el café y qué rodilla le duele. Póngalo en una página para la persona que se queda en su lugar.",
+"paper": ["Para quien cuida", "For the caregiver"],
+"t": {
+"em": "Primero, en una emergencia",
+"em_en": "First, in an emergency",
+"dir": "Dirección de esta casa",
+"dir_en": "Address of this house",
+"dir_ph": "12 Harbor Street, esquina con Mill Lane",
+"num": "Número de emergencia",
+"num_en": "Emergency number",
+"by": "Hecho gratis en Wren & Keel",
+"borrar": "¿Borrar todo lo que escribió en esta hoja?"
+},
+"sections": [
+["Para avisarnos", [
+["Nuestros nombres y teléfonos", "Ana, hija, 555-0142\nLuis, hijo, 555-0117", 2, "Our names and phones"],
+["Si no contestamos, llame a", "Rosa, vecina, tiene llave, 555-0163", 1, "If you cannot reach us, call"],
+["Doctor y farmacia", "Dra. Lowe 555-0188, farmacia Mill Road 555-0120", 2, "Doctor and pharmacy"]
+], "Reach us"],
+["La persona que recibe los cuidados", [
+["Nombre, y cómo le gusta que le digan", "Guadalupe. Le decimos Lupita.", 1, "Name, and what they like to be called"],
+["Alergias y condiciones que hay que saber", "Penicilina. No oye bien del lado izquierdo.", 2, "Allergies and conditions to know about"],
+["Lentes, audífonos, andador", "Los audífonos están en el plato azul, junto a la cama", 2, "Glasses, hearing aids, walker"]
+], "The person you are helping"],
+["El día", [
+["Comidas y bebidas", "Desayuna a las 8. Café con leche, no muy caliente.", 2, "Meals and drinks"],
+["Medicinas: dónde está la lista y quién las da", "La lista está en el refrigerador. Ana llena el pastillero los domingos.", 2, "Medicines: where the list is, who gives them"],
+["Descanso, visitas y salidas", "Siesta después de comer. La vecina viene los martes a las 3.", 2, "Rest, visitors and outings"]
+], "The day"],
+["Cómo ayudar", [
+["Lo que hace sin ayuda", "Se viste y se baña. Necesita su tiempo.", 1, "What they do alone"],
+["Dónde necesita una mano", "Los dos escalones del patio", 1, "Where they need a hand"],
+["Qué ayuda en un día difícil", "La radio, o las fotos del lago", 1, "What helps on a hard day"],
+["Llámenos si nota que", "No quiere comer, está confundida o se cae", 2, "Call us if you notice"]
+], "How to help"]
+],
+"faq": [
+["¿Qué debe llevar una hoja para cuidadores?", "Dos teléfonos, la dirección de la casa, las alergias, el doctor y la farmacia, las comidas y lo que la persona hace sin ayuda. Agregue por qué motivos quiere que le llamen, para que nadie tenga que adivinar."],
+["¿Se traduce lo que escribo?", "No. Solo los títulos salen en los dos idiomas. Lo que usted escribe queda tal cual, así que escriba en el idioma que lee la persona que va a cuidar."],
+["¿Copio aquí la lista de medicinas?", "Es mejor tener una sola lista, la del doctor o la farmacia, y escribir aquí dónde está. Dos copias pueden terminar diciendo cosas distintas. Esta hoja no reemplaza las indicaciones médicas."],
+["¿La puedo imprimir vacía?", "Sí. Deje todo en blanco e imprima. Cada espacio queda como una línea para escribir a mano."]
+]
+}
+}

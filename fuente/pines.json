@@ -430,5 +430,56 @@
   "img": "w3.png",
   "titulo": "Two questions to ask when you get home",
   "texto": "What they had to text you about, and what they had to work out alone. Each answer is a line missing from your notes."
+ },
+ {
+  "id": "ca1",
+  "dia": 15,
+  "pagina": "summer-camp-planner/",
+  "img": "ca1.png",
+  "titulo": "Summer camp planner: which weeks are still open?",
+  "texto": "Add your kids and the camps you are looking at, and see every open week for each child. Free, with no sign-up. The plan shown is an example."
+ },
+ {
+  "id": "ca2",
+  "dia": 22,
+  "pagina": "summer-camp-planner/",
+  "img": "ca2.png",
+  "titulo": "Summer camp sign-up: write down the date it opens",
+  "texto": "Put each camp's sign-up day and time on one plan, then add them all to your calendar with a reminder. Free summer camp planner."
+ },
+ {
+  "id": "ca3",
+  "dia": 31,
+  "pagina": "summer-camp-planner/",
+  "img": "ca3.png",
+  "titulo": "How much does a summer of camp cost?",
+  "texto": "Weeks, times price, times kids. Add your own camps and see the total before you book. Example prices. Free planner, no sign-up."
+ },
+ {
+  "id": "inv1",
+  "dia": 18,
+  "pagina": "home-inventory/",
+  "img": "inv1.png",
+  "titulo": "Home inventory list for insurance, room by room",
+  "texto": "List what you own one room at a time, with your own estimate of what each thing costs to replace. Ask your insurer what proof they need. Free, with no sign-up. The list shown is an example.",
+  "alt": "Pin with the title Home inventory list for insurance above the free tool, showing an example total and a Living room list with a sofa and a television."
+ },
+ {
+  "id": "inv2",
+  "dia": 27,
+  "pagina": "home-inventory/",
+  "img": "inv2.png",
+  "titulo": "Home inventory: what to write down for each item",
+  "texto": "Room, what it is, how many, what a new one would cost, brand, model and serial number, and whether you have a photo or receipt. Free home inventory list.",
+  "alt": "Pin showing the tool's form filled in for an example television: room, name, quantity, cost to replace, serial number note, photo and receipt boxes."
+ },
+ {
+  "id": "inv3",
+  "dia": 36,
+  "pagina": "home-inventory/",
+  "img": "inv3.png",
+  "titulo": "How to make a home inventory with your phone",
+  "texto": "Film each room slowly and open drawers, closets and boxes. Then type the list from the video, print it or download a spreadsheet. Free, no account. Example list.",
+  "alt": "Pin explaining to film each room first, above an example printed home inventory with Living room, Kitchen and Office sections."
  }
 ]
