@@ -15,7 +15,12 @@
 "num": "Número de emergencia",
 "num_en": "Emergency number",
 "by": "Hecho gratis en Wren & Keel",
-"borrar": "¿Borrar todo lo que escribió en esta hoja?"
+"borrar": "¿Borrar todo lo que escribió en esta hoja?",
+"send": "Enviar como mensaje",
+"copied": "Copiado. Péguelo en un mensaje o un correo.",
+"none": "Primero complete al menos una línea.",
+"blocked": "Aquí no se puede copiar. Imprímala.",
+"blank": "Hoja en blanco"
 },
 "sections": [
 ["Para avisarnos", [
@@ -44,6 +49,7 @@
 ["¿Qué debe llevar una hoja para cuidadores?", "Dos teléfonos, la dirección de la casa, las alergias, el doctor y la farmacia, las comidas y lo que la persona hace sin ayuda. Agregue por qué motivos quiere que le llamen, para que nadie tenga que adivinar."],
 ["¿Se traduce lo que escribo?", "No. Solo los títulos salen en los dos idiomas. Lo que usted escribe queda tal cual, así que escriba en el idioma que lee la persona que va a cuidar."],
 ["¿Copio aquí la lista de medicinas?", "Es mejor tener una sola lista, la del doctor o la farmacia, y escribir aquí dónde está. Dos copias pueden terminar diciendo cosas distintas. Esta hoja no reemplaza las indicaciones médicas."],
+["¿La puedo mandar por mensaje?", "Sí. En el celular, toque Enviar como mensaje y elija cómo mandarla. En la computadora, toque Copiar como mensaje y péguela. Solo van las líneas que llenó. Antes de enviarla, revise que no tenga claves ni códigos."],
 ["¿La puedo imprimir vacía?", "Sí. Deje todo en blanco e imprima. Cada espacio queda como una línea para escribir a mano."]
 ]
 }

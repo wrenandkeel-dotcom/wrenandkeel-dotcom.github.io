@@ -52,5 +52,14 @@
   "row": "Renewals, taxes and memberships in one list",
   "img": "r1.png",
   "cta": "home"
+ },
+ "parent-care-expenses-before-taxes": {
+  "title": "Parent Care Expenses: What to Gather Before Tax Season",
+  "desc": "A checklist for siblings who paid for a parent's care this year: who paid what, receipts, care invoices and miles. Free to tick or print.",
+  "h1": "A year of paying for a parent, in one folder",
+  "lead": "What to gather before tax season, when more than one of you paid.",
+  "row": "Payments, receipts and miles, before tax season",
+  "img": "gas3.png",
+  "cta": "care"
  }
 }

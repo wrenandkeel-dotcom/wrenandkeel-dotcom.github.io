@@ -109,6 +109,10 @@
 "It is safer to tell the sitter in person. A sheet on the fridge can be read by anyone who visits."
 ],
 [
+"Can I text it instead of printing it?",
+"Yes. On a phone, press Send as a message and choose how to send it. On a computer, press Copy as a message and paste it. Only the lines you filled in are included, so check for codes or passwords before you send."
+],
+[
 "Can I print it empty?",
 "Yes. Leave everything blank and print. Each field becomes a line to write on."
 ]
@@ -224,6 +228,10 @@
 "Somewhere inside the house that cannot be seen from a window, since it says when you are away. Send a photo of it to the sitter as well."
 ],
 [
+"Can I text it instead of printing it?",
+"Yes. On a phone, press Send as a message and choose how to send it. On a computer, press Copy as a message and paste it. Only the lines you filled in are included, so check for codes or passwords before you send."
+],
+[
 "Can I print it empty?",
 "Yes. Leave everything blank and print. Each field becomes a line to write on."
 ]
@@ -233,10 +241,10 @@
 "nav": "Pet sitter",
 "h1": "Pet sitter instructions",
 "title": "Pet Sitter Instructions Template: Fill In and Print Free",
-"desc": "Fill in one page for the pet sitter: feeding, walks, medicines, vet and hiding places. Print it or save it as a PDF. Free, no sign-up.",
-"lead": "Feeding times, the vet, and the place the cat hides. One page for whoever is looking after them.",
+"desc": "Fill in a pet sitter instructions template with a part for each dog or cat: food, medicines, walks, hiding places and the vet. Print it or text it. Free.",
+"lead": "Each animal gets its own part: what it eats, what it takes and where it hides. Add up to four, then print the page or send it as a message.",
 "paper": "For the pet sitter",
-"row": "Feeding, walks, medicines, the vet and hiding places.",
+"row": "Food, medicines and habits for each animal, plus the vet.",
 "sections": [
 [
 "Reach us",
@@ -259,28 +267,28 @@
 ]
 ],
 [
-"The animals",
+"Animals",
 [
 [
-"Names and what they look like",
-"Biscuit, brown terrier\nOlive, gray cat",
+"Name",
+"Biscuit",
+1
+],
+[
+"What it looks like",
+"Brown terrier, red collar",
 2
 ],
 [
 "Food: what, how much, when",
-"Biscuit: one cup at 7 am and 6 pm",
+"One level cup of the dry food at 7 am and 6 pm",
 2
 ],
 [
-"Never give them",
-"Grapes, onions, chocolate, chicken bones",
-1
-]
-]
+"Medicines: dose, when, how",
+"Half a tablet at 6 pm, inside a piece of cheese",
+2
 ],
-[
-"Every day",
-[
 [
 "Walks or litter",
 "Two walks. Lead is on the hook by the door.",
@@ -288,18 +296,76 @@
 ],
 [
 "Habits and hiding places",
-"Olive hides behind the dryer",
+"Barks at the mail. Hides from thunder under the desk.",
+2
+],
+[
+"Never give",
+"Grapes, onions, chocolate, chicken bones",
+1
+]
+],
+null,
+{
+"one": "Animal",
+"add": "Add another animal",
+"rm": "Remove",
+"sure": "Remove this animal and what you wrote about it?",
+"full": "Four animals is the most that stays readable. For more, print a second sheet.",
+"max": 4,
+"ph": [
+"Olive",
+"Gray cat, white paws",
+"Half a can at 8 am, in the blue bowl",
+"None",
+"Scoop the litter once a day",
+"Hides behind the dryer",
+"Milk, or the dog’s food"
+],
+"old": [
+0,
+1,
+2,
+3,
+4,
+-1,
+5,
+6,
+13,
+8,
+9,
+7,
+-1,
+10,
+-1,
+11,
+12,
+14
+]
+}
+],
+[
+"Every day",
+[
+[
+"Who eats first, and where",
+"Biscuit in the kitchen. Olive upstairs, door shut.",
 2
 ],
 [
 "Doors and gates",
 "Check the side gate is shut",
 1
+],
+[
+"Food, bags and cleaning things",
+"Cupboard under the sink",
+1
 ]
 ]
 ],
 [
-"Health",
+"The vet",
 [
 [
 "Vet and phone",
@@ -312,11 +378,6 @@
 1
 ],
 [
-"Medicines",
-"Half a tablet with the evening meal",
-2
-],
-[
 "Vet costs we agree to, up to",
 "300, then call us",
 1
@@ -327,11 +388,23 @@
 "faq": [
 [
 "What should pet sitter instructions include?",
-"What each animal eats and when, the vet and the after-hours vet, medicines, where they hide, and an amount the sitter can agree to at the vet if you cannot be reached."
+"For each animal: what it eats, how much and when, any medicine and how you give it, and where it hides. For the house: the vet, the after-hours vet, and an amount the sitter can agree to at the vet if you cannot be reached."
+],
+[
+"How do I use it for two or more pets?",
+"Press Add another animal. Each one gets its own part with its name at the top, up to four. If they eat different food, write the name on each container too."
+],
+[
+"Is a written note enough for medicines?",
+"Write the dose and the time, and show the sitter how you give it before you leave. Ask your vet if you are not sure about a dose."
 ],
 [
 "What about the vet's permission?",
 "Many vets like to hear from the owner first. Call before you leave and tell them who will be bringing your pet."
+],
+[
+"Can I text it instead of printing it?",
+"Yes. On a phone, press Send as a message and choose how to send it. On a computer, press Copy as a message and paste it. Only the lines you filled in are included, so check for codes or passwords before you send."
 ],
 [
 "Can I print it empty?",
@@ -442,6 +515,10 @@
 [
 "Should I copy the medicine list onto it?",
 "Keep one list, the one from the doctor or pharmacist, and write where it is. Two copies can end up saying different things. This sheet does not replace medical instructions."
+],
+[
+"Can I text it instead of printing it?",
+"Yes. On a phone, press Send as a message and choose how to send it. On a computer, press Copy as a message and paste it. Only the lines you filled in are included, so check for codes or passwords before you send."
 ],
 [
 "Can I print it empty?",

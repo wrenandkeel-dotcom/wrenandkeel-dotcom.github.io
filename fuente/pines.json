@@ -365,7 +365,7 @@
   "pagina": "pet-sitter-instructions/",
   "img": "p7.png",
   "titulo": "Pet information card for the sitter",
-  "texto": "Food, fears, habits and the vet. Fill in one page for each pet and print it. Free pet sitter template. Olive is made up."
+  "texto": "Food, medicines, habits and the vet. Each pet gets its own part, up to four on one page. Free pet sitter template. Olive is made up."
  },
  {
   "id": "b3",
@@ -481,5 +481,32 @@
   "titulo": "How to make a home inventory with your phone",
   "texto": "Film each room slowly and open drawers, closets and boxes. Then type the list from the video, print it or download a spreadsheet. Free, no account. Example list.",
   "alt": "Pin explaining to film each room first, above an example printed home inventory with Living room, Kitchen and Office sections."
+ },
+ {
+  "id": "gas1",
+  "dia": 11,
+  "pagina": "parent-care-expenses-before-taxes/",
+  "img": "gas1.png",
+  "titulo": "Paying for a parent's care: what to gather before taxes",
+  "texto": "Who paid the pharmacy, the grab bars, the home care? Put every payment on one line, with the receipt behind it. Free checklist for siblings, no sign-up. Example receipts. Not tax advice.",
+  "alt": "Three example paper receipts for a parent's care, two marked with who paid and one with a question mark."
+ },
+ {
+  "id": "gas2",
+  "dia": 21,
+  "pagina": "parent-care-expenses-before-taxes/",
+  "img": "gas2.png",
+  "titulo": "Medical mileage rate 2026: two rates, one date to remember",
+  "texto": "The IRS rate for medical miles was 20.5 cents until June 30, 2026 and 23.5 cents from July 1. Write down the date, place and miles of each trip, and ask a tax preparer what counts for you. Free checklist.",
+  "alt": "Pin with two large numbers: 20.5 cents a mile until June 30 and 23.5 cents a mile from July 1, IRS medical mileage rates for 2026."
+ },
+ {
+  "id": "gas3",
+  "dia": 33,
+  "pagina": "parent-care-expenses-before-taxes/",
+  "img": "gas3.png",
+  "titulo": "Caregiver tax folder: papers to gather for a parent's care",
+  "texto": "Payments, pharmacy statements, home care invoices, drives to appointments and the questions to take with you. A free checklist for siblings who shared the cost. Tick it or print it. Not tax advice.",
+  "alt": "Illustration of a folder with five sheets: payments, pharmacy statements, home care invoices, drives to appointments and questions."
  }
 ]
