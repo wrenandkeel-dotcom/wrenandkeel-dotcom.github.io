@@ -390,6 +390,7 @@ null,
 "What should pet sitter instructions include?",
 "For each animal: what it eats, how much and when, any medicine and how you give it, and where it hides. For the house: the vet, the after-hours vet, and an amount the sitter can agree to at the vet if you cannot be reached."
 ],
+["Can I use it for a cat sitter?", "Yes. Fill in one part for the cat: what it eats and when, how often to scoop the litter, where it hides, and which doors stay shut. Skip the walks. With two cats, give each one its own part."],
 [
 "How do I use it for two or more pets?",
 "Press Add another animal. Each one gets its own part with its name at the top, up to four. If they eat different food, write the name on each container too."
