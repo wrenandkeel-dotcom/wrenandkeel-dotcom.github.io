@@ -1,0 +1,78 @@
+<p>Five things sold on eBay in one week, all with free shipping. On the left, by sale price. On the right, by what was left after the fee, the postage, the packaging and what each one cost.</p>
+<figure class="orden"><div class="lado"><b class="cab-l">Sold for</b><ol><li>Winter coat <b>$48.00</b></li><li class="baja">Lamp <b>$36.00</b></li><li>Jeans <b>$28.00</b></li><li class="sube">Sewing patterns <b>$22.00</b></li><li>Enamel mug <b>$16.00</b></li></ol></div><svg viewBox="0 0 100 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C50 50 50 150 100 150"/><path d="M0 250C50 250 50 250 100 250"/><path d="M0 450C50 450 50 350 100 350"/><path class="baja" pathLength="1" d="M0 150C50 150 50 450 100 450"/><path class="sube" pathLength="1" d="M0 350C50 350 50 50 100 50"/></svg><div class="lado"><b class="cab-l">Kept</b><ol><li class="sube">Sewing patterns <b>$11.12</b></li><li>Winter coat <b>$10.25</b></li><li>Jeans <b>$9.94</b></li><li>Enamel mug <b>$5.75</b></li><li class="baja">Lamp <b>$2.56</b></li></ol></div><figcaption>$150.00 in sales, $39.62 kept. The shop and its numbers are made up.</figcaption></figure>
+<p>The lamp had the second-highest price and left the least. It was heavy and needed a big box. The sewing patterns cost $2, fit in a mailer and came out on top. You can’t see that from the sale price.</p>
+<h2>Where the lamp’s $36 went</h2>
+<table class="suma"><tbody><tr><th scope="row">Sold for, with free shipping</th><td>$36.00</td></tr><tr><th scope="row">eBay fee</th><td>−$5.69</td></tr><tr><th scope="row">Postage</th><td>−$16.50</td></tr><tr><th scope="row">Box and padding</th><td>−$3.25</td></tr><tr><th scope="row">What it cost at the thrift store</th><td>−$8.00</td></tr></tbody><tfoot><tr><th scope="row">Kept</th><td>$2.56</td></tr></tfoot></table>
+<p>If the buyer pays for shipping, add that to the sale price first. Then take off the same four things.</p>
+<p><b>The eBay fee comes off everything the buyer paid</b>, shipping and sales tax included. In most categories it’s 13.6% of that total, plus $0.40 an order, or $0.30 when the order is $10 or less. With 8% tax the lamp’s total was $38.88, so the fee was $5.69. Mercari works on a different base: 10% of the price plus the shipping the buyer paid.</p>
+<p class="libre"><a href="/resale-profit-calculator/">Check one of your own sales, free</a></p>
+<h2>What to write down, and when</h2>
+<p>Most of it is gone a week later, so take each number while it’s in front of you.</p>
+<div class="momentos"><section><h3>The day you buy it</h3><ul class="chk"><li>What it is</li><li>The date and the store</li><li>What you paid, and a photo of the receipt</li></ul></section><section><h3>The day you list it</h3><ul class="chk"><li>The site and the date</li><li>Where you put it: shelf, bin or closet</li></ul></section><section><h3>The day it sells</h3><ul class="chk"><li>The sale price, and shipping if the buyer paid it</li><li>The fee shown on the order, once it’s there</li><li>The postage you bought</li><li>The box, mailer and tape</li></ul></section></div>
+<h2 id="columns">The columns to copy</h2>
+<p>One row per item. Copy them, paste into the first cell of a new sheet in Excel or Google Sheets, and type over the lamp. The last column works itself out for the first 50 items.</p>
+<table class="cols"><thead><tr><th scope="col">Column</th><th scope="col">In the lamp’s row</th></tr></thead><tbody><tr><th scope="row">Item</th><td>Lamp</td></tr><tr><th scope="row">Date bought</th><td>Nov 7, 2026</td></tr><tr><th scope="row">Bought at</th><td>Thrift store</td></tr><tr><th scope="row">Cost</th><td>$8.00</td></tr><tr><th scope="row">Site</th><td>eBay</td></tr><tr><th scope="row">Date listed</th><td>Nov 8, 2026</td></tr><tr><th scope="row">Where it is</th><td>Shelf 2</td></tr><tr><th scope="row">Date sold</th><td>Dec 4, 2026</td></tr><tr><th scope="row">Sale price</th><td>$36.00</td></tr><tr><th scope="row">Shipping the buyer paid</th><td>$0.00</td></tr><tr><th scope="row">Fee</th><td>$5.69</td></tr><tr><th scope="row">Postage</th><td>$16.50</td></tr><tr><th scope="row">Packaging</th><td>$3.25</td></tr><tr class="fin"><th scope="row">Kept</th><td>$2.56, a formula</td></tr></tbody></table>
+<div class="acts copia"><button class="btn" type="button" data-copia="tsv-plan">Copy the columns</button><span role="status"></span></div>
+<script type="text/plain" id="tsv-plan">Item	Date bought	Bought at	Cost	Site	Date listed	Where it is	Date sold	Sale price	Shipping the buyer paid	Fee	Postage	Packaging	Kept
+Lamp	11/7/2026	Thrift store	8	eBay	11/8/2026	Shelf 2	12/4/2026	36	0	5.69	16.5	3.25	=IF(I2="","",I2+J2-K2-L2-M2-D2)
+													=IF(I3="","",I3+J3-K3-L3-M3-D3)
+													=IF(I4="","",I4+J4-K4-L4-M4-D4)
+													=IF(I5="","",I5+J5-K5-L5-M5-D5)
+													=IF(I6="","",I6+J6-K6-L6-M6-D6)
+													=IF(I7="","",I7+J7-K7-L7-M7-D7)
+													=IF(I8="","",I8+J8-K8-L8-M8-D8)
+													=IF(I9="","",I9+J9-K9-L9-M9-D9)
+													=IF(I10="","",I10+J10-K10-L10-M10-D10)
+													=IF(I11="","",I11+J11-K11-L11-M11-D11)
+													=IF(I12="","",I12+J12-K12-L12-M12-D12)
+													=IF(I13="","",I13+J13-K13-L13-M13-D13)
+													=IF(I14="","",I14+J14-K14-L14-M14-D14)
+													=IF(I15="","",I15+J15-K15-L15-M15-D15)
+													=IF(I16="","",I16+J16-K16-L16-M16-D16)
+													=IF(I17="","",I17+J17-K17-L17-M17-D17)
+													=IF(I18="","",I18+J18-K18-L18-M18-D18)
+													=IF(I19="","",I19+J19-K19-L19-M19-D19)
+													=IF(I20="","",I20+J20-K20-L20-M20-D20)
+													=IF(I21="","",I21+J21-K21-L21-M21-D21)
+													=IF(I22="","",I22+J22-K22-L22-M22-D22)
+													=IF(I23="","",I23+J23-K23-L23-M23-D23)
+													=IF(I24="","",I24+J24-K24-L24-M24-D24)
+													=IF(I25="","",I25+J25-K25-L25-M25-D25)
+													=IF(I26="","",I26+J26-K26-L26-M26-D26)
+													=IF(I27="","",I27+J27-K27-L27-M27-D27)
+													=IF(I28="","",I28+J28-K28-L28-M28-D28)
+													=IF(I29="","",I29+J29-K29-L29-M29-D29)
+													=IF(I30="","",I30+J30-K30-L30-M30-D30)
+													=IF(I31="","",I31+J31-K31-L31-M31-D31)
+													=IF(I32="","",I32+J32-K32-L32-M32-D32)
+													=IF(I33="","",I33+J33-K33-L33-M33-D33)
+													=IF(I34="","",I34+J34-K34-L34-M34-D34)
+													=IF(I35="","",I35+J35-K35-L35-M35-D35)
+													=IF(I36="","",I36+J36-K36-L36-M36-D36)
+													=IF(I37="","",I37+J37-K37-L37-M37-D37)
+													=IF(I38="","",I38+J38-K38-L38-M38-D38)
+													=IF(I39="","",I39+J39-K39-L39-M39-D39)
+													=IF(I40="","",I40+J40-K40-L40-M40-D40)
+													=IF(I41="","",I41+J41-K41-L41-M41-D41)
+													=IF(I42="","",I42+J42-K42-L42-M42-D42)
+													=IF(I43="","",I43+J43-K43-L43-M43-D43)
+													=IF(I44="","",I44+J44-K44-L44-M44-D44)
+													=IF(I45="","",I45+J45-K45-L45-M45-D45)
+													=IF(I46="","",I46+J46-K46-L46-M46-D46)
+													=IF(I47="","",I47+J47-K47-L47-M47-D47)
+													=IF(I48="","",I48+J48-K48-L48-M48-D48)
+													=IF(I49="","",I49+J49-K49-L49-M49-D49)
+													=IF(I50="","",I50+J50-K50-L50-M50-D50)
+													=IF(I51="","",I51+J51-K51-L51-M51-D51)</script>
+<h2>Three that get missed</h2>
+<p><b>A box of things for one price.</b> Share the price across what’s inside. Nine pieces for $45 is $5 each. If one is worth much more, give it a bigger share, as long as the shares still add up to $45.</p>
+<p><b>A return.</b> Write what you gave back, and leave the postage in: there, and back too if you paid for the return label.</p>
+<p><b>The ones that never sell.</b> The money is spent either way. Sort by date bought every couple of months, and mark down or donate the oldest.</p>
+<p>Your time and your gas aren’t in “kept”. If an item took an hour and left $2.56, that’s worth knowing too.</p>
+<h2>Work it backwards before you buy</h2>
+<p>You’re holding something you think will sell for $30 with free shipping, and you want $10 for your trouble. Start from the $30.</p>
+<table class="suma"><tbody><tr><th scope="row">Likely sale price</th><td>$30.00</td></tr><tr><th scope="row">eBay fee, with 8% tax</th><td>−$4.81</td></tr><tr><th scope="row">Postage</th><td>−$7.00</td></tr><tr><th scope="row">Mailer</th><td>−$0.50</td></tr><tr><th scope="row">What you want to keep</th><td>−$10.00</td></tr></tbody><tfoot><tr><th scope="row">The most to pay for it</th><td>$7.69</td></tr></tfoot></table>
+<h2>Keep the proof with the number</h2>
+<p>For things bought to resell, the IRS says your records should show who you paid, how much, proof that you paid, the date, and what the item was. A photo of the receipt with the item next to it covers a lot of that. This page is about keeping track. It isn’t tax advice.</p>
+<h2>Where the rules are</h2>
+<p>Read on December 30, 2026. Sites change their fees, so compare with your own orders. <a href="https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822">eBay selling fees</a>, for sellers without a store subscription; some categories, such as books, handbags, jewelry and watches, have other rates. <a href="https://www.mercari.com/us/help_center/article/169/">Mercari fees</a>. <a href="https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep">IRS, what kind of records should I keep</a>. We are not affiliated with any of them.</p>

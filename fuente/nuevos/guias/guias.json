@@ -1,0 +1,41 @@
+{
+ "bills-by-payday": {
+  "ruta": "monthly-bills-paid-biweekly",
+  "title": "How to Budget Monthly Bills When You’re Paid Biweekly",
+  "desc": "Which paycheck pays which bill, what to do when rent is due the day after payday, and who gets the third check. With a free plan to copy.",
+  "h1": "Monthly bills, a paycheck every two weeks",
+  "lead": "Give each bill to the check that comes before it. Then share the rent between two checks, so it doesn’t empty one.",
+  "row": "Which check pays what, rent included",
+  "img": "bp2.png",
+  "boton": "<a class=\"btn\" href=\"#plan\">Get the plan to copy</a>",
+  "nota": "Rent due the day after payday? Read how to spread it",
+  "cierre": ["Do it once for the whole year", "Bills by Payday matches up to 40 bills to your paydays, sets money aside from each check for the big ones, and marks the tight paydays while you can still move something.", "bbp-year", "Year ahead sheet from January to April, from the filled-in example: each payday with what is left to live on and labels such as Tight and Extra", "Or try it with 8 bills first, free"],
+  "sigue": ["which-paycheck-pays-it", "paycheck-calendar-2027", "yearly-household-bills-and-renewals"]
+ },
+ "resale-ledger": {
+  "ruta": "track-reselling-profit",
+  "title": "How to Track Reselling Profit per Item (Free Template)",
+  "desc": "What to write down for each thing you resell, and how to see what’s left after the fee, postage, packaging and cost. Free columns to copy.",
+  "h1": "How to track what you keep on every item you resell",
+  "lead": "The sale price tells you very little. Write down the fee, the postage, the packaging and what you paid, and you’ll see which finds were worth it.",
+  "row": "What to write down, and columns to copy",
+  "img": "rl2.png",
+  "boton": "<a class=\"btn\" href=\"#columns\">Get the columns to copy</a>",
+  "nota": "Selling more than a few? Read what to write down for each item",
+  "cierre": ["When fifty rows turn into five hundred", "The Resale Ledger fills in the fee when you pick the site, shares the price of a box across its pieces, and shows which stores and sites leave you the most.", "rl-items", "Inventory sheet from the filled-in example: where each item sold, the price, the cost, the fee and what was kept", "Or check one sale first, free"],
+  "sigue": ["resale-profit-calculator", "home-inventory"]
+ },
+ "headcount-wedding-planner": {
+  "ruta": "wedding-cost-per-guest",
+  "title": "Wedding Cost per Guest, and How to Cut the List Kindly",
+  "desc": "Work out what one more wedding guest really costs, with service charge, tax, rentals and the extra table. Then shorten the list without a fight.",
+  "h1": "What a wedding guest really costs, and how to shorten the list",
+  "lead": "The price on the quote is only the start. Work out your real number together, and the list gets easier to talk about.",
+  "row": "The real number, and what to say to family",
+  "img": "hw2.png",
+  "boton": "<a class=\"btn\" href=\"#say\">Get the messages to copy</a>",
+  "nota": "Trying to shorten the list? Read how to do it without a fight",
+  "cierre": ["Now try it with your real list", "In the Headcount Wedding Planner you mark each guest yes, no or maybe, and the total moves with it. Each of you scores the names apart, and it shows where you disagree.", "hwp-change", "If the number changes: total cost from 20 fewer guests, $32,682, to 10 more, $38,809, from the filled-in example", "Or work out one guest first, free"],
+  "sigue": ["one-more-guest", "house-sitter-instructions", "pet-sitter-instructions"]
+ }
+}
