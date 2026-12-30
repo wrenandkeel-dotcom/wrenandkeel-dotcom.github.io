@@ -1105,5 +1105,177 @@
   "titulo": "Cat sitter instructions template, free to print or text",
   "texto": "Tell the cat sitter where your cat hides, what is normal and which doors stay shut. Fill in this free cat sitter sheet for up to four cats, then print one page or send it as a message. Nothing you type is sent to us.",
   "alt": "A black cat peeking over a white dryer, with its tail showing at the side."
+ },
+ {
+  "id": "bp10",
+  "dia": 21,
+  "tema": "dinero",
+  "pagina": "which-paycheck-pays-it/",
+  "img": "bp10.png",
+  "titulo": "Three-paycheck months in 2027: find yours by your first payday",
+  "texto": "Paid every two weeks? Some months of 2027 hold three paydays, and which ones depends on your first payday of the year. Save this chart, then put your payday and bills into the free calculator to see what each check covers. If a holiday moves your payday, a month can change.",
+  "alt": "Chart of the first payday of 2027 and the months with three paychecks. January 1: January, July, December. January 8: April, October. January 14: July, December."
+ },
+ {
+  "id": "bp11",
+  "dia": 24,
+  "tema": "dinero",
+  "pagina": "which-paycheck-pays-it/",
+  "img": "bp11.png",
+  "titulo": "Budget by paycheck: see what’s left after the bills each check pays",
+  "texto": "In this example a $1,640 paycheck has to cover rent and the electric bill, so $494 is left until the next one. Type your take-home pay, your next payday and up to 8 bills on this free page and see it for every check. Example numbers. For planning only, not financial advice.",
+  "alt": "A paycheck for $1,640 with two bills clipped to it, rent for $1,050 and electric for $96. The torn-off gold end reads $494 left."
+ },
+ {
+  "id": "rl11",
+  "dia": 19,
+  "tema": "reventa",
+  "pagina": "1099-k-for-resellers/",
+  "img": "rl11.png",
+  "titulo": "1099-K threshold for resellers: $20,000 and 200 sales, explained",
+  "texto": "A selling site has to send a 1099-K when it paid you more than $20,000 and you had more than 200 sales in the year. Both, not one or the other. You can still get one below that, and some states set a lower number. No form doesn’t mean nothing to report. Free U.S. guide, not tax advice.",
+  "alt": "Form 1099-K closed with two gold padlocks. One reads more than $20,000 paid to you, the other more than 200 sales, with the word and between them."
+ },
+ {
+  "id": "rl12",
+  "dia": 22,
+  "tema": "reventa",
+  "pagina": "1099-k-for-resellers/",
+  "img": "rl12.png",
+  "titulo": "Selling used clothes online: do you owe tax on your own old coat?",
+  "texto": "If you sold your own things for less than you paid, you don’t owe tax on that sale, and you can’t deduct the loss. If it shows up on a 1099-K, there’s a space at the top of Schedule 1 to enter the amount. Things you bought to resell work differently. Free U.S. federal guide, not tax advice.",
+  "alt": "Green coat on a wooden hanger with a white tag that reads Tax owed $0."
+ },
+ {
+  "id": "hw12",
+  "dia": 20,
+  "tema": "boda",
+  "pagina": "wedding-guest-list-template/",
+  "img": "hw12.png",
+  "titulo": "Wedding guest list checklist: four people who get left out",
+  "texto": "The two of you need chairs and dinner. So do whoever is marrying you, the photographer and band if their contract asks for a meal, and the partners whose names you don’t know yet. Copy this free guest list into Excel or Google Sheets and give each person a line.",
+  "alt": "Four place settings with name cards: the two of you, whoever marries you, photographer and band, and a partner you haven’t met."
+ },
+ {
+  "id": "hw13",
+  "dia": 24,
+  "tema": "boda",
+  "pagina": "wedding-guest-list-template/",
+  "img": "hw13.png",
+  "titulo": "How to count wedding guests: one line per person, not per couple",
+  "texto": "One envelope to the Ortiz family is three people at dinner, and one of them needs a high chair. This free wedding guest list has a line for each person and counts your guests and households for you. Copy it into Excel or Google Sheets. Names are made up.",
+  "alt": "Envelope addressed to the Ortiz family above two gold chairs labeled Rosa and Miguel and a high chair labeled Leo, 4."
+ },
+ {
+  "id": "hw14",
+  "dia": 19,
+  "tema": "boda",
+  "pagina": "wedding-tables-by-guest-count/",
+  "img": "hw14.png",
+  "titulo": "What size tablecloth for a 60-inch round table? Floor-length chart",
+  "texto": "For cloth to the floor, a 60-inch round takes a 120-inch cloth, a 72-inch round takes 132 and a 48-inch round takes 108. Long tables are here too. Sizes are for tables 30 inches high, so check with your rental company. Free page with a table chart for 50 to 250 guests.",
+  "alt": "Tablecloth chart. 48-inch round: 108 inches. 60-inch round: 120. 72-inch round: 132. 6-foot long: 90 by 132. 8-foot long: 90 by 156."
+ },
+ {
+  "id": "hw15",
+  "dia": 21,
+  "tema": "boda",
+  "pagina": "wedding-tables-by-guest-count/",
+  "img": "hw15.png",
+  "titulo": "How many people fit at a 60-inch round table? 8 or 10",
+  "texto": "Eight people have elbow room at a 60-inch round table. Ten is full, and big chairs, chargers and tall centerpieces make it tighter. Plan with the smaller number, then type your guest count on this free page to see how many tables you need.",
+  "alt": "Round table seen from above, split in half. One side is set for 8 with elbow room, the other for 10, where the plates almost touch."
+ },
+ {
+  "id": "hw16",
+  "dia": 26,
+  "tema": "boda",
+  "pagina": "wedding-cost-per-guest/",
+  "img": "hw16.png",
+  "titulo": "Parents adding names to the wedding guest list? What to say",
+  "texto": "Instead of arguing about each name, give them seats to fill: “One of the tables is yours: eight seats, and you choose who sits in them.” They pick the people and your total stays where it is. The full message is ready to copy in this free guide, with two more for awkward talks.",
+  "alt": "Round table with a white cloth and eight green chairs. A large card on it reads Mom and Dad, 8 seats, you choose who."
+ },
+ {
+  "id": "hw17",
+  "dia": 23,
+  "tema": "boda",
+  "pagina": "wedding-cost-per-guest/",
+  "img": "hw17.png",
+  "titulo": "Questions to ask a wedding caterer before you settle the guest list",
+  "texto": "The price per person is only the first line of the bill. Ask about the service charge, tax, rentals, the minimum, the final count and meals for kids and vendors, and get the answers in writing. Copy the whole message from this free guide and send it to your caterer.",
+  "alt": "Silver serving dome above a menu card with six questions for a caterer, from the full cost of one guest to the price of kids’ meals."
+ },
+ {
+  "id": "ct2",
+  "dia": 26,
+  "pagina": "cat-sitter-instructions/",
+  "img": "ct2.png",
+  "titulo": "Are lilies poisonous to cats? Move them before the sitter comes",
+  "texto": "Yes. Every part of true lilies and daylilies is poisonous to cats, even the water in the vase, according to the FDA. Put them away before you go, along with string, ribbon and hair ties. Then fill in this free cat sitter sheet with food, litter, hiding places and the vet.",
+  "alt": "White lilies in a glass vase, with a gray cat’s paw reaching for them from the side."
+ },
+ {
+  "id": "ct3",
+  "dia": 28,
+  "pagina": "cat-sitter-instructions/",
+  "img": "ct3.png",
+  "titulo": "Cat sitter checklist: tell them where every litter box is",
+  "texto": "A sitter who finds one litter box may stop looking. Write down how many there are, where each one is, how often to scoop and which door has to stay open. This free cat sitter sheet has a line for each. Fill it in, then print it or send it as a message.",
+  "alt": "Cutaway of a house with two litter boxes. The one in the laundry room is marked Found. The one in the upstairs bath, next to a black cat, is marked Missed."
+ },
+ {
+  "id": "cs1",
+  "dia": 29,
+  "pagina": "could-someone-run-your-home/",
+  "img": "cs1.png",
+  "titulo": "School pickup list: who else is allowed to get your kids?",
+  "texto": "If you got stuck one afternoon, could another adult pick up the kids, and would the school let them? Check the names on the school’s pickup list. It’s one of ten jobs in this free two-minute check, which shows what to write down first at your house.",
+  "alt": "Clipboard with a school pickup list. The first line says You, and the second and third are empty, with a pencil pointing at them."
+ },
+ {
+  "id": "cs2",
+  "dia": 32,
+  "pagina": "could-someone-run-your-home/",
+  "img": "cs2.png",
+  "titulo": "Heat goes out while you’re away? What to write down at home",
+  "texto": "Whoever is at home needs two things: the company you use and the name on your account. Put both on a note by the thermostat. Then go through this free two-minute check, ten jobs around the house, to see what else only you know how to do.",
+  "alt": "Round thermostat that reads No heat, and you’re away. A yellow note below has blank lines for who to call and the account name."
+ },
+ {
+  "id": "ml4",
+  "dia": 25,
+  "pagina": "mental-load-list/",
+  "img": "ml4.png",
+  "titulo": "Mental load examples: the task, and what someone had to remember",
+  "texto": "Anyone can see the trash go out. Somebody also had to know which night it is, which bin, and that the bags are nearly gone. Seven everyday tasks with the thinking behind them, and a free printable list of 40 jobs to go through together.",
+  "alt": "Two-column chart. Everyone sees: trash, laundry, groceries, lunch, pet, practice and bills. Someone remembers: what each one takes to keep in mind."
+ },
+ {
+  "id": "ml5",
+  "dia": 31,
+  "pagina": "mental-load-list/",
+  "img": "ml5.png",
+  "titulo": "Chores kids can take over completely, and lighten the mental load",
+  "texto": "Packing their own bag, feeding the pet, taking the trash out on its night. Each one is a whole job with a clear end. Show them once or twice, and then let them be the one who remembers. Free mental load list with 40 household jobs to print and go through together.",
+  "alt": "Green school backpack with three tags: pack your own bag, feed the pet, and trash out on its night."
+ },
+ {
+  "id": "cv4",
+  "dia": 27,
+  "pagina": "care-visit-schedule/",
+  "img": "cv4.png",
+  "titulo": "Family caregiver schedule: 3 ways to share care for a parent",
+  "texto": "Take weekends in turn if everyone lives close by. Pick fixed days if you want something easy to remember. If one of you lives with your parent, the others take the weekends. Add your names to this free schedule maker and send everyone the same calendar. Example names.",
+  "alt": "Three week plans for siblings: weekends in turn for Ana, Ben and Cory, fixed days on Tuesday and Sunday, and one main caregiver with weekends off."
+ },
+ {
+  "id": "cv5",
+  "dia": 34,
+  "pagina": "care-visit-schedule/",
+  "img": "cv5.png",
+  "titulo": "Caregiver schedule for siblings: one rule when someone can’t come",
+  "texto": "Agree on it now: whoever can’t come finds the swap and tells the group. It keeps the same person from filling every gap. Then set up the turns for weekends and holidays with this free visit schedule maker and send the link to your family. Names are an example.",
+  "alt": "White fridge with a calendar card where Ben is crossed out and Ana is written in, and a yellow note: You find the swap. Then tell the group."
  }
 ]
