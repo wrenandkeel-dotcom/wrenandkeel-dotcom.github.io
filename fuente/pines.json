@@ -562,5 +562,239 @@
   "titulo": "Household bills calendar: every bill, a year ahead",
   "texto": "Type one due date and the next twelve months work themselves out, so the yearly ones do not catch you out. Part of Household Handover for Excel and Google Sheets, $29. Made-up household in the picture.",
   "alt": "Two spreadsheets of a made-up household: a list of bills and a twelve-month payment calendar."
+ },
+ {
+  "id": "pc1",
+  "dia": 0,
+  "pagina": "paycheck-calendar-2027/",
+  "img": "pc1.png",
+  "titulo": "2027 paycheck calendar: which months have three?",
+  "texto": "Paid every other week? See which months of 2027 bring three paychecks and print the calendar. Free, no sign-up.",
+  "alt": "January 2027 on a wall calendar with three paydays circled: January 1, 15 and 29."
+ },
+ {
+  "id": "pc2",
+  "dia": 0,
+  "pagina": "paycheck-calendar-2027/",
+  "img": "pc2.png",
+  "titulo": "Three-paycheck months in 2027, by payday",
+  "texto": "Find your first payday of 2027 and see your months with three paychecks. Free page with all 14 biweekly schedules and a printable calendar.",
+  "alt": "A list of first paydays in January 2027 with the months that bring three paychecks."
+ },
+ {
+  "id": "e01",
+  "dia": 10,
+  "pagina": "paycheck-calendar-2027/",
+  "img": "e01.png",
+  "titulo": "Biweekly pay schedule 2027: who gets 27 paychecks?",
+  "texto": "Every other Friday from January 1 adds up to 27 paydays, with three in January, July and December. January 1 is a bank holiday, so check the date with your employer. Free page with every biweekly schedule and a calendar to print.",
+  "alt": "Large number 27 above a strip of the twelve months of 2027, with three paychecks stacked in January, July and December."
+ },
+ {
+  "id": "e02",
+  "dia": 11,
+  "pagina": "summer-camp-planner/",
+  "img": "e02.png",
+  "titulo": "Summer camp planning: the weeks to fill first",
+  "texto": "The week after school ends, the week of July 4 and the last two of August are the hard ones to cover. Many camps have finished by late August. Add your kids and your camps and see which weeks are still open. Free planner, no sign-up.",
+  "alt": "Illustrated trail map with three tents marking the week after school ends, the week of July 4 and the last two weeks of August."
+ },
+ {
+  "id": "e03",
+  "dia": 12,
+  "pagina": "paycheck-calendar-2027/",
+  "img": "e03.png",
+  "titulo": "Pay periods in 2027: every two weeks vs twice a month",
+  "texto": "Paid every two weeks, most schedules bring 26 paychecks in 2027. Paid twice a month, you get 24 and no month has three. Look up your first payday on the free 2027 pay calendar.",
+  "alt": "Two columns of paychecks: 26 for people paid every two weeks, with two highlighted, and 24 for people paid twice a month."
+ },
+ {
+  "id": "e04",
+  "dia": 13,
+  "pagina": "summer-camp-planner/",
+  "img": "e04.png",
+  "titulo": "Summer camp planning calendar to share with the other parent",
+  "texto": "Put the camps, the open weeks and the sign-up dates in one plan, then send the link. It opens the same plan on their phone. Free summer camp planner, no sign-up. The plan in the picture is made up.",
+  "alt": "Phone showing the free summer camp planner with a made-up plan for two kids: open weeks, sign-up dates and camps."
+ },
+ {
+  "id": "e05",
+  "dia": 14,
+  "pagina": "household-handover/",
+  "img": "e05.png",
+  "titulo": "Household manual template: where the shut-offs and the papers are",
+  "texto": "Write down where the water and gas shut off, where the breaker box is and which box holds the papers. Household Handover puts it on the page someone would open first. Workbook for Excel and Google Sheets, $29.",
+  "alt": "Floor plan of a made-up home with four numbered pins: water shut-off, gas shut-off, breaker box and the papers."
+ },
+ {
+  "id": "e06",
+  "dia": 15,
+  "pagina": "paycheck-calendar-2027/",
+  "img": "e06.png",
+  "titulo": "Extra paycheck months 2027: plan the third one before it lands",
+  "texto": "Check this month's bills, look ahead for one that comes once a year, and keep some for something you want. Find your three-paycheck months of 2027 on the free calendar. For planning only, not financial advice.",
+  "alt": "Illustrated paycheck dated July 30, 2027 with three tear-off strips: this month's bills, a yearly bill and something you want."
+ },
+ {
+  "id": "e07",
+  "dia": 16,
+  "pagina": "parent-care-expenses-before-taxes/",
+  "img": "e07.png",
+  "titulo": "Claiming a parent as a dependent: questions for your tax preparer",
+  "texto": "When several of you support the same parent, ask before you agree on who it will be. A free list of questions and papers to take with you, with links to the IRS publications. Not tax advice.",
+  "alt": "Clipboard with four questions about claiming a parent, to take to a tax preparer."
+ },
+ {
+  "id": "e08",
+  "dia": 17,
+  "pagina": "summer-camp-planner/",
+  "img": "e08.png",
+  "titulo": "Summer camp waitlist? Keep a plan B in the same place",
+  "texto": "Mark each camp as booked, on a waitlist or not booked yet, and see which weeks could still fall through for each child. Free summer camp planner, no sign-up.",
+  "alt": "Illustrated green duffel bag with a tag that reads Swim school, July 5 to 16, Waitlist."
+ },
+ {
+  "id": "e09",
+  "dia": 18,
+  "pagina": "yearly-household-bills-and-renewals/",
+  "img": "e09.png",
+  "titulo": "Non monthly expenses: find the yearly bills in your statements",
+  "texto": "Go through your last twelve months of bank and card statements once and mark what came a single time: insurance, registration, memberships, software. A free yearly bills list to tick off or print. Made-up statement in the picture.",
+  "alt": "Made-up 2026 card statement with four yearly bills highlighted in yellow and a highlighter pen across the corner."
+ },
+ {
+  "id": "e10",
+  "dia": 19,
+  "pagina": "parent-care-expenses-before-taxes/",
+  "img": "e10.png",
+  "titulo": "Pharmacy receipts for taxes: ask for the year-end statement",
+  "texto": "Ask each pharmacy your parent used for its 2026 statement, then add the doctor bills, the insurance papers and the home care invoices. Free checklist of parent care expenses to gather. Not tax advice.",
+  "alt": "Illustrated amber pill bottle with a label that reads 2026 year-end statement, for your parent's tax folder."
+ },
+ {
+  "id": "e11",
+  "dia": 20,
+  "pagina": "shared-care-ledger/",
+  "img": "e11.png",
+  "titulo": "Split bills by income: sharing a parent's care costs",
+  "texto": "Share a parent's care equally, by take-home pay, or with percentages you choose. Shared Care Ledger does the math for two to six people in Excel and Google Sheets, $19 for the whole family. Made-up figures in the picture.",
+  "alt": "Comparison of $1,000 of care split three ways: $333 each, or $300, $486 and $214 by take-home pay. Made-up figures."
+ },
+ {
+  "id": "e12",
+  "dia": 21,
+  "pagina": "household-handover/",
+  "img": "e12.png",
+  "titulo": "Household bills list: keep paying, cancel, or can wait?",
+  "texto": "Next to each bill, note what should happen if you cannot be reached. Whoever steps in sees it without guessing. Part of Household Handover, a workbook for Excel and Google Sheets, $29. Made-up bills in the picture.",
+  "alt": "Three envelopes stamped by hand: mortgage, keep paying; streaming, cancel; house cleaner, can wait. Made-up bills."
+ },
+ {
+  "id": "e13",
+  "dia": 22,
+  "pagina": "emergency-binder-checklist/",
+  "img": "e13.png",
+  "titulo": "Important documents checklist: write down where each one is",
+  "texto": "Birth certificates, passports, insurance, the deed, the will. Note the place first and make copies another day. One section of the free household emergency binder checklist, to tick or print.",
+  "alt": "Illustrated green filing cabinet with an open drawer labeled birth certificates, above insurance policies and deed or lease."
+ },
+ {
+  "id": "e14",
+  "dia": 23,
+  "pagina": "household-handover/",
+  "img": "e14.png",
+  "titulo": "Wallet emergency card template, with one for the fridge",
+  "texto": "Who to call, their number, allergies and where the household file is kept. Cut-out cards come on the last page of the print version of Household Handover, $29, with the emergency binder workbook. Made-up details in the picture.",
+  "alt": "Card held to a fridge door by a yellow magnet, headed If I need help, with made-up contact details and an allergy."
+ },
+ {
+  "id": "e15",
+  "dia": 24,
+  "pagina": "yearly-household-bills-and-renewals/",
+  "img": "e15.png",
+  "titulo": "Yearly bills list: four that come with your car",
+  "texto": "Registration, insurance, roadside assistance and, in some states, an inspection. Write down the date and the amount of each one. Free list of household bills that come once or twice a year.",
+  "alt": "Illustrated yellow car with four labels: registration, insurance, inspection and roadside help."
+ },
+ {
+  "id": "e16",
+  "dia": 25,
+  "pagina": "shared-care-ledger/",
+  "img": "e16.png",
+  "titulo": "Sharing caregiving with siblings: when one pays and one drives",
+  "texto": "Agree on what an hour counts as, then write down the money and the time. Shared Care Ledger puts both in one balance, for Excel and Google Sheets, $19. You can set the hour to 0. Made-up figures in the picture.",
+  "alt": "Balance scale with a $70 pharmacy payment on one side and 3.5 hours at the doctor on the other, level at $20 an hour."
+ },
+ {
+  "id": "e17",
+  "dia": 26,
+  "pagina": "household-handover/",
+  "img": "e17.png",
+  "titulo": "Household management spreadsheet: which jobs would be missed first?",
+  "texto": "For each job, write who does it, who else knows how, and how many days before it is missed. You see what to teach first. Household Handover for Excel and Google Sheets, $29. Made-up home in the picture.",
+  "alt": "Numbers from large to small: 3 days for a prescription refill, 5 for the mortgage, 30 for the after-school program, 200 for the furnace."
+ },
+ {
+  "id": "e18",
+  "dia": 27,
+  "pagina": "shared-care-ledger/",
+  "img": "e18.png",
+  "titulo": "Caregiver expenses: who paid for what, on one list",
+  "texto": "One line for each payment, with the date, the amount and the name. Open it with Google Sheets, invite your family, and everyone sees the same balance. Shared Care Ledger, $19 for the whole family. Made-up family in the picture.",
+  "alt": "Made-up chat between three siblings about who paid for a walker, above a real ledger sheet with the line highlighted."
+ },
+ {
+  "id": "e19",
+  "dia": 28,
+  "pagina": "household-handover/",
+  "img": "e19.png",
+  "titulo": "Household bills spreadsheet: type each bill once",
+  "texto": "Add the electric bill with any due date. The next one shows up on the page that whoever steps in would read first. Household Handover for Excel and Google Sheets, $29. Made-up home in the picture.",
+  "alt": "Two real sheets joined by an arrow: a bill typed in the Bills sheet appears in the list of money leaving in the next 30 days."
+ },
+ {
+  "id": "e20",
+  "dia": 29,
+  "pagina": "shared-care-ledger/",
+  "img": "e20.png",
+  "titulo": "Elderly parent expenses: what counts as shared?",
+  "texto": "The pharmacy, yes. The electric bill, paid from Mom's account. The birthday flowers, a gift. Mark each line and only the shared ones go into the balance. Shared Care Ledger for Excel and Google Sheets, $19. Made-up example in the picture.",
+  "alt": "Illustrated bouquet wrapped in kraft paper with a tag that reads $45.00, a gift, not shared. Made-up example."
+ },
+ {
+  "id": "e21",
+  "dia": 30,
+  "pagina": "emergency-binder-checklist/",
+  "img": "e21.png",
+  "titulo": "Emergency binder checklist: pick a day to update it",
+  "texto": "The weekend the clocks change is easy to remember. In the U.S. the next one is March 14, 2027. Read your household binder once from top to bottom and tell two people where it is. Free checklist, no sign-up.",
+  "alt": "Illustrated wall clock with the hour moving from two to three, for the clock change on March 14, 2027."
+ },
+ {
+  "id": "e22",
+  "dia": 31,
+  "pagina": "household-handover/",
+  "img": "e22.png",
+  "titulo": "Important documents organizer: which passport expires next?",
+  "texto": "Write each expiration date once. Household Handover lists the documents with 90 days or less to go, along with anything else still missing. Workbook for Excel and Google Sheets, $29.",
+  "alt": "Three illustrated green passports with a yellow label that reads Expires within 90 days."
+ },
+ {
+  "id": "e23",
+  "dia": 32,
+  "pagina": "shared-care-ledger/",
+  "img": "e23.png",
+  "titulo": "Caregiver spreadsheet: what a parent's care costs each month",
+  "texto": "See the money and the hours for twelve months, by person. The totals come from the payments you already wrote down. Shared Care Ledger for Excel and Google Sheets, $19. Made-up family in the picture.",
+  "alt": "Real month-by-month sheet for three made-up siblings, with a note showing the January total of 666.65."
+ },
+ {
+  "id": "e24",
+  "dia": 33,
+  "pagina": "household-handover/",
+  "img": "e24.png",
+  "titulo": "Emergency binder template for Excel and Google Sheets: what is inside",
+  "texto": "A workbook with 15 sheets, a filled-in example, 16 pages to print and cards for the wallet and the fridge. Household Handover costs $29, one payment in US dollars, for one household.",
+  "alt": "Price tag of $29 next to the Household Handover cover, above a list of the four things included."
  }
 ]

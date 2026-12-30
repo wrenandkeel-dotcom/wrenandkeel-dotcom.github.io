@@ -61,5 +61,16 @@
   "row": "Payments, receipts and miles, before tax season",
   "img": "gas3.png",
   "cta": "care"
+ },
+ "paycheck-calendar-2027": {
+  "title": "2027 Biweekly Pay Calendar: Months With Three Paychecks (Free PDF)",
+  "desc": "Paid every other week? Find your first payday of 2027 and see which months bring three paychecks. Free printable calendar, no sign-up.",
+  "h1": "Which months of 2027 have three paychecks",
+  "lead": "Look for your first payday of the year. The answer is on the same line.",
+  "row": "Every biweekly schedule, with a calendar to print",
+  "img": "pc1.png",
+  "cta": "home",
+  "boton": "<a class=\"btn\" href=\"/paycheck-calendar-2027/Paycheck-Calendar-2027.pdf\">Download the calendar (PDF)</a>",
+  "cierre": "<section class=\"hand\"><div class=\"w s two\"><div><h2>A bill that comes once a year can take the whole third check</h2></div><div><p>List the yearly ones before they arrive: insurance, registrations, property tax, memberships. The checklist is free and takes a few minutes.</p><p style=\"margin-top:22px\"><a class=\"btn\" style=\"background:var(--spruce);color:#fff\" href=\"/yearly-household-bills-and-renewals/\">See the yearly bills</a></p></div></div></section>"
  }
 }
