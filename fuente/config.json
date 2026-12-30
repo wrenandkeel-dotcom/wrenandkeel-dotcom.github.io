@@ -5,7 +5,7 @@
  "precio": "29",
  "compra2": "https://wrenkeel.gumroad.com/l/shared-care-ledger",
  "precio2": "19",
- "nuevos": {"bills-by-payday": false, "resale-ledger": false, "headcount-wedding-planner": false},
+ "nuevos": {"bills-by-payday": true, "resale-ledger": true, "headcount-wedding-planner": true},
  "compra3": "https://wrenkeel.gumroad.com/l/bills-by-payday",
  "precio3": "19",
  "compra4": "https://wrenkeel.gumroad.com/l/resale-ledger",
