@@ -508,5 +508,59 @@
   "titulo": "Caregiver tax folder: papers to gather for a parent's care",
   "texto": "Payments, pharmacy statements, home care invoices, drives to appointments and the questions to take with you. A free checklist for siblings who shared the cost. Tick it or print it. Not tax advice.",
   "alt": "Illustration of a folder with five sheets: payments, pharmacy statements, home care invoices, drives to appointments and questions."
+ },
+ {
+  "id": "v-faltan",
+  "dia": 9,
+  "pagina": "household-handover/",
+  "img": "venta-faltan.png",
+  "titulo": "The emergency binder list that gets shorter as you fill it in",
+  "texto": "Add a phone number or a date and that line goes away. The Gaps sheet tells you what nobody else could find yet. Household Handover, a workbook for Excel and Google Sheets, $29.",
+  "alt": "Pin with a spreadsheet titled What is still missing, listing twelve gaps in a made-up household."
+ },
+ {
+  "id": "v-saldo",
+  "dia": 17,
+  "pagina": "shared-care-ledger/",
+  "img": "venta-saldo.png",
+  "titulo": "Splitting a parent's care costs: who gives what to whom",
+  "texto": "Each of you writes down what you paid and the hours you gave. The Balance sheet says it in plain words. Example figures. Shared Care Ledger for Excel and Google Sheets, $19.",
+  "alt": "Pin with the words Cory gives Ben 373.16 above a spreadsheet that evens out costs between three siblings. Example figures."
+ },
+ {
+  "id": "v-comparar",
+  "dia": 19,
+  "pagina": "household-handover/",
+  "img": "venta-comparar.png",
+  "titulo": "Emergency binder: blank PDF or workbook?",
+  "texto": "A PDF is fine if little changes at your home. If bills, dates and people keep changing, a workbook updates the totals and lists what is missing. Household Handover includes both, $29.",
+  "alt": "Comparison table of a blank PDF and a workbook for a household emergency binder."
+ },
+ {
+  "id": "v-horas",
+  "dia": 23,
+  "pagina": "shared-care-ledger/",
+  "img": "venta-horas.png",
+  "titulo": "Caring for a parent: write down the waiting room, too",
+  "texto": "Driving, waiting, phone calls and paperwork all count. You agree on what an hour is worth, or set it to 0 and share only the money. Shared Care Ledger for Excel and Google Sheets, $19.",
+  "alt": "Pin with a log of hours given by three siblings: appointments, groceries, phone calls. Example figures."
+ },
+ {
+  "id": "v-paraquienno",
+  "dia": 25,
+  "pagina": "household-handover/",
+  "img": "venta-paraquienno.png",
+  "titulo": "Household emergency binder: when not to buy one",
+  "texto": "It is not a will and it does not hold passwords. If one page for the sitter is enough, our free sheets already do that. If more people depend on your home running, look at Household Handover, $29.",
+  "alt": "Pin titled Do not buy this if, with three cases in which the workbook is not the right choice."
+ },
+ {
+  "id": "v-anio",
+  "dia": 30,
+  "pagina": "household-handover/",
+  "img": "venta-anio.png",
+  "titulo": "Household bills calendar: every bill, a year ahead",
+  "texto": "Type one due date and the next twelve months work themselves out, so the yearly ones do not catch you out. Part of Household Handover for Excel and Google Sheets, $29. Made-up household in the picture.",
+  "alt": "Two spreadsheets of a made-up household: a list of bills and a twelve-month payment calendar."
  }
 ]
