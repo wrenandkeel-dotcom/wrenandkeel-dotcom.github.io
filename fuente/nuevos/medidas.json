@@ -1,0 +1,104 @@
+{
+ "img": {
+  "bbp-left": [
+   1100,
+   446
+  ],
+  "bbp-rows": [
+   1072,
+   610
+  ],
+  "bbp-payday": [
+   1800,
+   876
+  ],
+  "bbp-year": [
+   1200,
+   880
+  ],
+  "bbp-months": [
+   1100,
+   828
+  ],
+  "bbp-balance": [
+   1500,
+   756
+  ],
+  "which-paycheck-pays-it": [
+   1200,
+   584
+  ],
+  "rl-hero": [
+   1100,
+   661
+  ],
+  "rl-items": [
+   1600,
+   896
+  ],
+  "rl-sites": [
+   1500,
+   1046
+  ],
+  "rl-buy": [
+   1400,
+   629
+  ],
+  "rl-year": [
+   1100,
+   1801
+  ],
+  "hwp-one": [
+   786,
+   374
+  ],
+  "hwp-two": [
+   1300,
+   295
+  ],
+  "hwp-change-m": [
+   900,
+   663
+  ],
+  "hwp-change": [
+   1700,
+   638
+  ],
+  "hwp-map": [
+   1800,
+   1159
+  ],
+  "hwp-scores": [
+   1000,
+   660
+  ],
+  "hwp-guests": [
+   1900,
+   712
+  ],
+  "one-more-guest": [
+   1100,
+   858
+  ]
+ },
+ "calc": {
+  "bills-by-payday": {
+   "h1": "Which paycheck pays&nbsp;it?",
+   "lead": "Bills come by the month. Paychecks often don’t. Add your next payday and your bills to see what each check covers and what’s left until the next one.",
+   "title": "Which Paycheck Pays It? Free Bills by Payday Calculator (2027)",
+   "desc": "Enter your next payday and up to 8 bills. See which paycheck covers each one, what’s left until the next, and the three-paycheck months of 2027. Free, no sign-up."
+  },
+  "resale-ledger": {
+   "h1": "What did I really keep?",
+   "lead": "Type what it cost and what it sold for. The fee, the postage and the box come off, line by line.",
+   "title": "What did I really keep? Free resale profit calculator",
+   "desc": "Type what an item cost and what it sold for. See the eBay, Poshmark, Mercari, Depop or Etsy fee come off, line by line, and what you really kept. Free, no sign-up."
+  },
+  "headcount-wedding-planner": {
+   "h1": "What does one more guest cost?",
+   "lead": "More than the menu price. Add the service charge, the tax, the chair, and sometimes a whole new table.",
+   "title": "What Does One More Wedding Guest Cost? Free Calculator",
+   "desc": "Turn a per-person quote into what you really pay: service charge, sales tax, rentals, the invitation and the extra table. Free, no sign-up."
+  }
+ }
+}
