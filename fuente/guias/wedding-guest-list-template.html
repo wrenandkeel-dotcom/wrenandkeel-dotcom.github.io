@@ -1,0 +1,25 @@
+<p>The first thing a venue asks is how many of you there’ll be. You don’t know yet, and that’s fine. You need two numbers: the people you’re sure about, and the people you’re sure about plus the maybes.</p>
+<h2>Get to two numbers in one evening</h2>
+<ol class="pasos"><li><b>Write your lists apart.</b> Ten minutes each, no talking. Everybody you’d want there.</li><li><b>Put them side by side.</b> Names on both lists are a yes. The rest are a maybe for now. Don’t argue about anybody tonight.</li><li><b>Add who comes with them.</b> Partners, children, and a line for each guest’s guest. They eat and sit too.</li><li><b>Ask your parents for names, not for a number.</b> Those go in as maybes until the two of you agree.</li><li><b>Count.</b> Yes is your low number. Yes plus maybe is your high one.</li></ol>
+<h2 id="sheet">The sheet to copy</h2>
+<p>One line per person, never per couple. Copy it, paste into the first cell of a new sheet in Excel or Google Sheets, and type over the names. It counts the first 300 people.</p>
+<table class="cols"><thead><tr><th scope="col">Column</th><th scope="col">What goes in it</th></tr></thead><tbody><tr><th scope="row">Name</th><td>One person. “Grace’s guest” counts</td></tr><tr><th scope="row">Household</th><td>The same word for everyone who shares an invitation</td></tr><tr><th scope="row">Whose side</th><td>Yours, your partner’s or both</td></tr><tr><th scope="row">Coming?</th><td>Yes, Maybe or No</td></tr><tr><th scope="row">Child</th><td>Age, if the caterer charges less</td></tr><tr><th scope="row">Food</th><td>Allergies, vegetarian, high chair</td></tr><tr><th scope="row">Address</th><td>Once per household is enough</td></tr><tr class="fin"><th scope="row">Your numbers</th><td>Low, high and invitations, all formulas</td></tr></tbody></table>
+<div class="acts copia"><button class="btn" type="button" data-copia="tsv-g">Copy the sheet</button><span role="status"></span></div>
+<script type="text/plain" id="tsv-g">Name	Household	Whose side	Coming?	Child	Food	Address		Your numbers	
+Rosa Ortiz	Ortiz	Ana	Yes					Low: only the yeses	=COUNTIF(D2:D301,"Yes")
+Miguel Ortiz	Ortiz	Ana	Yes		Vegetarian			High: yes and maybe	=COUNTIF(D2:D301,"Yes")+COUNTIF(D2:D301,"Maybe")
+Leo Ortiz	Ortiz	Ana	Maybe	4	High chair			Households on the list	=SUMPRODUCT((B2:B301<>"")/COUNTIF(B2:B301,B2:B301&""))
+Grace Eriksen	Eriksen	Ben	Yes					Children	=COUNT(E2:E301)
+Grace’s guest	Eriksen	Ben	Maybe						
+Joan Hartley	Hartley	Ben	Maybe						</script>
+<p>With the made-up names in it, you’ll see 3 for low, 6 for high, 3 households and 1 child. If a count looks short, check that everyone has Yes, Maybe or No in the fourth column.</p>
+<h2>Take both numbers to the venue</h2>
+<p>Ask for a price at each one. The low number shows you the least you’d pay, because many venues set a minimum. The high number shows whether everybody fits.</p>
+<div class="recado"><blockquote id="v0">Hi! We’re just starting to look. Our list is between 80 and 110 people. Could you tell us:<br>1. How many people fit, seated, with room to dance?<br>2. What would it cost with 80, and with 110?<br>3. Is there a minimum, in dollars or in guests?<br>4. When do you need the final number?<br>Thank you!</blockquote><div class="acts copia"><button class="btn alt" type="button" data-copia="v0">Copy the message</button><span role="status"></span></div></div>
+<p>Don’t count on people saying no. If the high number doesn’t fit the room or the money, shorten the list before you sign.</p>
+<p class="libre"><a href="/one-more-guest/">See what one more guest would cost, free</a></p>
+<h2>Four that get left out</h2>
+<ul class="chk"><li>The two of you. You need chairs and dinner</li><li>Whoever is marrying you, and their partner</li><li>The photographer and the band. Many contracts ask for a meal</li><li>Partners whose names you don’t know yet</li></ul>
+<h2>When the maybes won’t settle</h2>
+<p>Agree on a rule first and use it for both families, so nobody is choosing between two cousins. <a href="/wedding-cost-per-guest/">Here’s how to shorten the list kindly</a>, with messages you can copy.</p>
+<p>The names and the numbers on this page are made up.</p>
