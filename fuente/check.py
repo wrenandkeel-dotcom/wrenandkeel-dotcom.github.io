@@ -24,11 +24,15 @@ for u in urls:
 for l in sorted(links-{u[len(U):] for u in urls}):
     s,_=get(U+l)
     if s!=200: bad.append(f"link {l}: status {s}")
-s,b=get(U+"/feed.xml"); feed=b.decode("utf8","ignore"); items=feed.count("<item>")
+feed="";ok=True  # one feed per Pinterest board
+for f in ("feed","feed-budget","feed-wedding","feed-reselling"):
+    s,b=get(f"{U}/{f}.xml"); feed+=b.decode("utf8","ignore")
+    if s!=200: ok=False; bad.append(f"{f}: status {s}")
 day0=dt.date(2026,12,22); today=dt.datetime.now(dt.timezone.utc).date(); due=[p for p in P if p.get("dia",0)<=(today-day0).days]
-info["feed"]=f"{items} of {len(due)} pins due"
-stale=s!=200 or items<min(len(due),1) or (due and due[-1]["titulo"].split(":")[0].replace("&","&amp;")[:30] not in feed)
-if stale: bad.append("feed: today’s pin is missing")
+missing=[p["img"] for p in due if "/"+p["img"] not in feed]
+info["feed"]=f"{len(due)-len(missing)} of {len(due)} pins due"
+stale=not ok or bool(missing)
+if missing: bad.append("feed: missing "+", ".join(missing[:5]))
 info["days_left"]=max(p["dia"] for p in P)-(today-day0).days
 if info["days_left"]<14: soft.append(f"only {info['days_left']} days of pins left")
 s,b=get("https://www.youtube.com/feeds/videos.xml?channel_id=UCo1Nqt-6jE4BUq4yvkydo7g",2)
