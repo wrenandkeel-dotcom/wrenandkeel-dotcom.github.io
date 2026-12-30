@@ -1086,5 +1086,24 @@
   "titulo": "Wedding guest list template to start before you book a venue",
   "texto": "Every venue asks how many. Copy this free guest list into Google Sheets or Excel, mark each name yes, maybe or no, and it counts your low number, your high number and your households. With a message to send the venue.",
   "alt": "Round table set for ten seen from above. Seven chairs are filled and three are marked with a question mark. The table reads 80, the yeses, and 110, and maybes."
+ },
+ {
+  "id": "hw11",
+  "dia": 14,
+  "tema": "boda",
+  "pagina": "wedding-tables-by-guest-count/",
+  "img": "hw11.png",
+  "titulo": "How many tables for 100 wedding guests? Seating chart by size",
+  "texto": "100 wedding guests need 13 tables of 8 or 10 tables of 10. Save this chart, then type your own guest count to see your tables. Also how many people fit at 60 and 72-inch rounds, tablecloth sizes and what to ask the venue.",
+  "alt": "Chart of wedding tables by guest count. 50 guests: 7 tables of 8 or 5 of 10. 100 guests: 13 or 10. 150 guests: 19 or 15. 200 guests: 25 or 20."
+ },
+ {
+  "id": "ct1",
+  "dia": 15,
+  "pagina": "cat-sitter-instructions/",
+  "img": "ct1.png",
+  "titulo": "Cat sitter instructions template, free to print or text",
+  "texto": "Tell the cat sitter where your cat hides, what is normal and which doors stay shut. Fill in this free cat sitter sheet for up to four cats, then print one page or send it as a message. Nothing you type is sent to us.",
+  "alt": "A black cat peeking over a white dryer, with its tail showing at the side."
  }
 ]

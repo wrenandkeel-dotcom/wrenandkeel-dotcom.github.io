@@ -144,5 +144,19 @@
   "extra": {
    "css": "<link rel=\"stylesheet\" href=\"/estilo.css\"><link rel=\"stylesheet\" href=\"/guias.css\">"
   }
+ },
+ "wedding-tables-by-guest-count": {
+  "title": "How Many Tables for 100 Wedding Guests? Chart for 50 to 250",
+  "desc": "100 guests need 13 tables of 8, 10 tables of 10 or 9 tables of 12. See the chart from 50 to 250 guests, how many fit at each table size, and cloth sizes.",
+  "h1": "How many tables for your wedding guests?",
+  "lead": "100 guests fill 10 tables of ten, or 13 tables of eight. Type your own number, or find it in the chart from 50 to 250.",
+  "row": "A chart from 50 to 250 guests, with table sizes",
+  "img": "hw11.png",
+  "cta": "home",
+  "boton": "<a class=\"btn\" href=\"#chart\">See the chart</a><button class=\"btn alt\" type=\"button\" onclick=\"print()\">Print or save as PDF</button>",
+  "fin": "<script src=\"/guias.js\"></script><script>(()=>{const g=document.getElementById('ng'),s=document.getElementById('ns'),r=document.getElementById('nr'),f=()=>{const a=parseInt(g.value,10),b=parseInt(s.value,10);if(!(a>0&&b>0)){r.innerHTML='<b>Type both numbers</b>How many people, and how many seats at each table.';return}const t=Math.ceil(a/b),l=t*b-a;r.innerHTML='<b>'+t+(t===1?' table':' tables')+'</b>'+(l?l+(l===1?' seat':' seats')+' left over at the last table.':'Every seat is taken. One more guest needs table '+(t+1)+'.')};g.oninput=s.oninput=f;f()})()</script>",
+  "extra": {
+   "css": "<link rel=\"stylesheet\" href=\"/estilo.css\"><link rel=\"stylesheet\" href=\"/guias.css\">"
+  }
  }
 }
