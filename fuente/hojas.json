@@ -2,8 +2,8 @@
 "babysitter-information-sheet": {
 "nav": "Babysitter",
 "h1": "Babysitter information sheet",
-"title": "Babysitter Information Sheet: Fill In and Print Free",
-"desc": "Fill in one page for the babysitter: phone numbers, bedtime, food, allergies and house rules. Print it or save it as a PDF. Free, no sign-up.",
+"title": "Babysitter Information Sheet: Free Printable, One Page",
+"desc": "A one-page sheet for the babysitter: phone numbers, bedtime, food, allergies and house rules. Fill it in on screen, then print it or text it. No sign-up.",
 "lead": "Everything the sitter would otherwise text you about, on one page. Fill in what you know and print it. Leave a line blank and you can write on it by hand.",
 "paper": "For the babysitter",
 "row": "Phones, bedtime, food, allergies and the rules you care about.",
@@ -109,6 +109,18 @@
 "It is safer to tell the sitter in person. A sheet on the fridge can be read by anyone who visits."
 ],
 [
+"The same sitter comes every week. Do I fill it in again?",
+"No. Check “Remember what I type on this device” and it will be there next time. Change where you are going and when you will be home, then print it. Skip that option on a shared computer."
+],
+[
+"What if I am leaving for several days?",
+"Write the days down as well: school, pickups, medicines and bills. This checklist goes through it two weeks, three days and one night before you leave.",
+[
+"/who-runs-the-house-while-you-are-away/",
+"See the handover checklist"
+]
+],
+[
 "Can I text it instead of printing it?",
 "Yes. On a phone, press Send as a message and choose how to send it. On a computer, press Copy as a message and paste it. Only the lines you filled in are included, so check for codes or passwords before you send."
 ],
@@ -116,13 +128,63 @@
 "Can I print it empty?",
 "Yes. Leave everything blank and print. Each field becomes a line to write on."
 ]
+],
+"consejos": {
+"h": "What to write, and what to show in person",
+"c": [
+[
+"Write it down",
+[
+"Where you will be, with the name of the place, in case your phone is off",
+"One adult close enough to be at the door in ten minutes",
+"<a href=\"https://www.poison.org/\">Poison Control</a>, 1-800-222-1222. In the US the call is free"
+]
+],
+[
+"For each child",
+[
+"The bedtime routine in order: bath, teeth, two books, door half open",
+"Their own words for things, if only you know what “gaga” means",
+"What they will say you allow, and whether you do"
+]
+],
+[
+"House rules",
+[
+"When the screens go off",
+"Who may come in, including friends of the older ones",
+"Whether the sitter may take photos, and where they may not end up",
+"What the sitter can eat, and where to park"
+]
+],
+[
+"Show these, even if you wrote them",
+[
+"Where the allergy pen or inhaler is, and how it works",
+"The alarm, and the door that sticks",
+"The car seat, if there will be any driving",
+"Gates, the pool cover and anything else with a trick to it"
+]
+]
+]
+},
+"prod": [
+"One evening fits on one page. Two weeks do not",
+"For a hospital stay or a long trip, Household Handover also covers school pickups, medicines, bills and who can step in. You fill in the workbook, and it writes the two pages someone would read first.",
+"hh-hero",
+1206,
+890,
+"Open First page, filled in, with three people to call and what each child needs"
+],
+"mas": [
+"who-runs-the-house-while-you-are-away"
 ]
 },
 "house-sitter-instructions": {
 "nav": "House sitter",
 "h1": "House sitter instructions",
-"title": "House Sitter Instructions Template: Fill In and Print Free",
-"desc": "One page of house sitter instructions: keys, water shut-off, plants, mail, trash day and who to call. Fill in, print or save as PDF. Free, no sign-up.",
+"title": "House Sitter Instructions Template: One Page, Free to Print",
+"desc": "One page for your house sitter: keys, water shut-off, plants, mail, trash day and who to call. Fill it in on screen, then print it or text it. No sign-up.",
 "lead": "You know which valve to turn and which neighbor has a key. Put it on one page before you lock the door.",
 "paper": "For the house sitter",
 "row": "Keys, water, plants, trash day, and who fixes what.",
@@ -228,6 +290,10 @@
 "Somewhere inside the house that cannot be seen from a window, since it says when you are away. Send a photo of it to the sitter as well."
 ],
 [
+"How detailed should it be?",
+"Enough that they do not have to text you about an ordinary day. If a line needs a paragraph, show them instead and write down only what they would forget."
+],
+[
 "Can I text it instead of printing it?",
 "Yes. On a phone, press Send as a message and choose how to send it. On a computer, press Copy as a message and paste it. Only the lines you filled in are included, so check for codes or passwords before you send."
 ],
@@ -235,13 +301,65 @@
 "Can I print it empty?",
 "Yes. Leave everything blank and print. Each field becomes a line to write on."
 ]
+],
+"consejos": {
+"h": "Before you hand over the keys",
+"c": [
+[
+"Walk through it together",
+[
+"Turn the water off and on again once, so they know how the valve feels",
+"Open the breaker box and point out the switch that trips",
+"Lock and unlock every door from the outside",
+"Set the alarm, and let them turn it off"
+]
+],
+[
+"Say what is fine and what is not",
+[
+"Which bed, which towels, and whether friends can stay over",
+"The food they can finish",
+"Where to park, and what the neighbors mind",
+"The lowest and highest you want the thermostat"
+]
+],
+[
+"When something breaks",
+[
+"Water running: shut it off first, then call",
+"Anything else: send a photo before calling the repair person",
+"The amount they can spend without waiting for you",
+"The neighbor with the second key, in case theirs gets lost"
+]
+],
+[
+"If it is more than the house",
+[
+"Pets at home? Add the <a href=\"/pet-sitter-instructions/\">pet sitter sheet</a>, or the <a href=\"/cat-sitter-instructions/\">one for cats</a>",
+"Someone who needs care? Leave a <a href=\"/caregiver-information-sheet/\">caregiver sheet</a> too",
+"Gone for weeks? Start with the <a href=\"/who-runs-the-house-while-you-are-away/\">handover checklist</a>"
+]
+]
+]
+},
+"prod": [
+"And if they had to run the house, not just mind it?",
+"Household Handover keeps the shut-offs and who to call next to the bills, the papers and the jobs only you do. You fill in the workbook, and it writes the two pages someone would read first.",
+"hh-shutoffs",
+1180,
+260,
+"Open First page, section 7: water shut-off, gas shut-off and electrical panel, with where they are and who to call"
+],
+"mas": [
+"who-runs-the-house-while-you-are-away",
+"home-inventory"
 ]
 },
 "pet-sitter-instructions": {
 "nav": "Pet sitter",
 "h1": "Pet sitter instructions",
-"title": "Pet Sitter Instructions Template: Fill In and Print Free",
-"desc": "Fill in a pet sitter instructions template with a part for each dog or cat: food, medicines, walks, hiding places and the vet. Print it or text it. Free.",
+"title": "Free Pet Sitter Instructions Template to Print or Text",
+"desc": "A pet sitter instructions template with a part for each animal: food, medicines, walks, hiding places and the vet. Fill in up to four, then print or text it.",
 "lead": "Each animal gets its own part: what it eats, what it takes and where it hides. Add up to four, then print the page or send it as a message.",
 "paper": "For the pet sitter",
 "row": "Food, medicines and habits for each animal, plus the vet.",
@@ -291,7 +409,7 @@
 ],
 [
 "Walks or litter",
-"Two walks. Lead is on the hook by the door.",
+"Two walks. Leash is on the hook by the door.",
 2
 ],
 [
@@ -359,7 +477,7 @@ null,
 ],
 [
 "Food, bags and cleaning things",
-"Cupboard under the sink",
+"Cabinet under the sink",
 1
 ]
 ]
@@ -390,7 +508,14 @@ null,
 "What should pet sitter instructions include?",
 "For each animal: what it eats, how much and when, any medicine and how you give it, and where it hides. For the house: the vet, the after-hours vet, and an amount the sitter can agree to at the vet if you cannot be reached."
 ],
-["Can I use it for a cat sitter?", "Yes. Fill in one part for the cat: what it eats and when, how often to scoop the litter, where it hides, and which doors stay shut. Skip the walks. With two cats, give each one its own part."],
+[
+"Can I use it for a cat sitter?",
+"Yes, if there are other animals too: give the cat its own part and skip the walks. If you only have cats, there is a sheet with lines for the litter boxes, the doors that stay shut and what is normal for each one.",
+[
+"/cat-sitter-instructions/",
+"Fill in the cat sitter sheet"
+]
+],
 [
 "How do I use it for two or more pets?",
 "Press Add another animal. Each one gets its own part with its name at the top, up to four. If they eat different food, write the name on each container too."
@@ -411,6 +536,298 @@ null,
 "Can I print it empty?",
 "Yes. Leave everything blank and print. Each field becomes a line to write on."
 ]
+],
+"top": [
+"/cat-sitter-instructions/",
+"Only cats? Use the cat sitter sheet"
+],
+"consejos": {
+"h": "What to write for each animal",
+"c": [
+[
+"Every pet",
+[
+"The food by its name on the bag, and the scoop you really use",
+"What is normal, such as skipping breakfast, so nobody worries for nothing",
+"The trick for the pill, if there is one",
+"Where it goes when it is scared, and what brings it out"
+]
+],
+[
+"Dogs",
+[
+"How long the walk is, which way, and on or off the leash",
+"What sets it off: other dogs, bikes, the mail",
+"How many hours it can be left alone",
+"Couch, bed or crate at night"
+]
+],
+[
+"Fish, birds and small pets",
+[
+"Put each day’s food in its own small container, so it is hard to give too much",
+"How the cage closes, and who must not be out at the same time",
+"Lights and heaters: which stay on, and which go off at night"
+]
+],
+[
+"Before you leave",
+[
+"Call the vet and say who may bring your pet",
+"Leave two extra days of food, in case you are late getting back",
+"Put the leash, the carrier and the medicines where the sheet says they are",
+"Have the sitter come once while you are home"
+]
+]
+]
+},
+"prod": [
+"The pets are covered. And the rest of the house?",
+"Household Handover lists everyone who relies on your home, pets included: what they need, when, and who can step in. The bills, the papers and the jobs only you do go in the same workbook.",
+"hh-hero",
+1206,
+890,
+"Open First page, filled in: the children, a parent and Biscuit the dog, with what each one needs and who can step in"
+],
+"mas": [
+"who-runs-the-house-while-you-are-away"
+]
+},
+"cat-sitter-instructions": {
+"nav": "Cat sitter",
+"h1": "Cat sitter instructions",
+"title": "Cat Sitter Instructions Template: Free, Fill In and Print",
+"desc": "A free page for your cat sitter: food, litter, hiding places, doors that stay shut and when to call the vet. Fill it in for up to four cats, print or text it.",
+"lead": "Food, litter, hiding places and the doors that stay shut. Each cat gets its own part, up to four, on a page you can print or send as a message.",
+"paper": "For the cat sitter",
+"row": "Food, litter, hiding places, and what is normal for each cat.",
+"img": "img/cat-sitter-instructions.png",
+"top": [
+"/pet-sitter-instructions/",
+"Dogs or other pets too? Use the pet sitter sheet"
+],
+"sections": [
+[
+"Reach us",
+[
+[
+"Our names and phones",
+"Maya 555-0142",
+2
+],
+[
+"Away from and until",
+"Friday to Monday evening",
+1
+],
+[
+"If you cannot reach us, call",
+"Dana, 555-0163",
+1
+]
+]
+],
+[
+"Cats",
+[
+[
+"Name",
+"Olive",
+1
+],
+[
+"What it looks like",
+"Gray, white paws, no collar",
+1
+],
+[
+"Food and treats: what, how much, when",
+"Half a can at 8 am and 6 pm, blue bowl",
+2
+],
+[
+"Medicines: dose, when, how",
+"Half a tablet at 6 pm, inside a soft treat",
+2
+],
+[
+"What is normal for this cat",
+"Leaves half and comes back for it later",
+2
+],
+[
+"Hiding places, and what brings it out",
+"Behind the dryer. Shake the treat bag.",
+2
+],
+[
+"Petting and play",
+"Chin yes, belly no. Likes the feather toy.",
+1
+]
+],
+null,
+{
+"one": "Cat",
+"add": "Add another cat",
+"rm": "Remove",
+"sure": "Remove this cat and what you wrote about it?",
+"full": "Four cats is the most that stays readable. For more, print a second sheet.",
+"max": 4,
+"ph": [
+"Pip",
+"Orange, notch in the left ear",
+"A quarter cup of dry food at 8 am",
+"None",
+"Sleeps most of the day on top of the fridge",
+"Under the guest bed. Leave it there.",
+"Comes to you when it wants to"
+],
+"old": []
+}
+],
+[
+"Litter and water",
+[
+[
+"Litter boxes: where, and how often to scoop",
+"Laundry room and upstairs bath. Once a day.",
+2
+],
+[
+"Used litter, and where the new bag is",
+"Tie it up, outside bin. New bag is under the sink.",
+2
+],
+[
+"Water bowls or fountain",
+"Fresh water daily. Fountain needs filling on Sunday.",
+1
+]
+]
+],
+[
+"Doors and the carrier",
+[
+[
+"Indoors only, or goes out",
+"Indoors only, both of them",
+1
+],
+[
+"Doors and windows to keep shut",
+"Balcony, and the laundry window",
+1
+],
+[
+"Where the carrier is",
+"Hall closet, top shelf",
+1
+]
+]
+],
+[
+"The vet",
+[
+[
+"Vet and phone",
+"Mill Road Animal Hospital, 555-0188",
+1
+],
+[
+"After-hours vet",
+"Number and address",
+1
+],
+[
+"Vet costs we agree to, up to",
+"300, then call us",
+1
+]
+]
+]
+],
+"consejos": {
+"h": "What a cat sitter cannot guess",
+"c": [
+[
+"Food and water",
+[
+"Which bowl belongs to which cat, and whether one steals from the other",
+"How much is usually left over at the end of the day",
+"How many treats, or there will be too many"
+]
+],
+[
+"Litter",
+[
+"How many boxes there are. A sitter who finds one may stop looking",
+"What is normal, so a change stands out",
+"Which door has to stay open for them to get there"
+]
+],
+[
+"Hiding and getting out",
+[
+"The three places to look first, and the one nobody would think of",
+"Whether to leave the cat alone once it has been seen",
+"The door it runs for, and what to do with it before bringing bags in"
+]
+],
+[
+"Put away before you go",
+[
+"True lilies and daylilies. Every part is poisonous to cats, even the water in the vase, according to the <a href=\"https://www.fda.gov/animal-veterinary/animal-health-literacy/lovely-lilies-and-curious-cats-dangerous-combination\">FDA</a>",
+"String, ribbon and hair ties",
+"Onion, garlic and chives, which the <a href=\"https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets\">ASPCA</a> lists as harmful"
+]
+]
+]
+},
+"faq": [
+[
+"What should I leave for a cat sitter?",
+"What each cat eats and when, where the litter boxes are and how often to scoop, which doors stay shut, where each one hides, and the vet. Then one line about what is normal for that cat, because the sitter has nothing to compare it with."
+],
+[
+"When should the sitter call the vet?",
+"A cat that keeps trying to pee and passes little or nothing needs a vet right away. Cornell’s Feline Health Center calls a blocked urethra an absolute emergency. For a cat that stops eating or hides more than usual, ask your vet before you leave how long is too long, and write that down.",
+[
+"https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease",
+"Read what Cornell says about it"
+]
+],
+[
+"How often should a cat sitter come?",
+"Agree on it before you leave and write the times down. With a visit every day, someone notices a full bowl or a clean litter box while it still matters. A cat that takes medicine may need more than one."
+],
+[
+"My cat hides from strangers. What should I tell the sitter?",
+"Say where it hides and that it is fine to leave it there. Ask the sitter to see the cat once per visit, without pulling it out, and to tell you if the food has not been touched."
+],
+[
+"How do I add a second cat?",
+"Press Add another cat. Each one gets its own part with its name at the top, up to four. If they look alike, write down the one mark that tells them apart."
+],
+[
+"Can I text it instead of printing it?",
+"Yes. On a phone, press Send as a message and choose how to send it. On a computer, press Copy as a message and paste it. Only the lines you filled in are included, so check for codes or passwords before you send."
+],
+[
+"Can I print it empty?",
+"Yes. Leave everything blank and print. Each field becomes a line to write on."
+]
+],
+"prod": [
+"The cats are covered. And the rest of the house?",
+"Household Handover lists everyone who relies on your home, pets included: what they need, when, and who can step in. The bills, the papers and the jobs only you do go in the same workbook.",
+"hh-hero",
+1206,
+890,
+"Open First page, filled in, with people to call and who needs looking after"
+],
+"mas": [
+"who-runs-the-house-while-you-are-away"
 ]
 },
 "caregiver-information-sheet": {

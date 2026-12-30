@@ -113,7 +113,7 @@
  },
  {
   "id": "s5",
-  "dia": 12,
+  "dia": 25,
   "pagina": "pet-sitter-instructions/",
   "img": "pet-sitter-instructions-2.png",
   "titulo": "What your pet sitter should know before you leave",
@@ -610,7 +610,7 @@
  },
  {
   "id": "e04",
-  "dia": 13,
+  "dia": 26,
   "pagina": "summer-camp-planner/",
   "img": "e04.png",
   "titulo": "Summer camp planning calendar to share with the other parent",
@@ -886,5 +886,205 @@
   "titulo": "How to price items from a bulk lot or thrift box",
   "texto": "Eight pieces from a $60 box cost $7.50 each. The Resale Ledger splits a lot across its items and tells you when it has paid for itself. Excel and Google Sheets, $29.",
   "alt": "Eight pieces of clothing from a $60 box, each marked $7.50."
+ },
+ {
+  "id": "rl4",
+  "dia": 16,
+  "tema": "reventa",
+  "pagina": "track-reselling-profit/",
+  "img": "rl4.png",
+  "titulo": "How to track reselling profit: the $36 lamp that left $2.56",
+  "texto": "It sold on eBay with free shipping. Then came the fee, $16.50 of postage, the box and the $8 it cost at the thrift store. A free guide to what to write down for each item, with columns to copy. Made-up shop, fee estimated with 8% sales tax. Not affiliated with eBay.",
+  "alt": "Illustrated table lamp, lit, with a tag that reads You keep $2.56."
+ },
+ {
+  "id": "hw4",
+  "dia": 16,
+  "tema": "boda",
+  "pagina": "wedding-cost-per-guest/",
+  "img": "hw4.png",
+  "titulo": "No plus ones wedding wording: what to text a friend who asks",
+  "texto": "“I wish we could. We only have room for partners who live together, and we’re keeping it the same for everybody.” Copy this message, and two more for a parent who keeps adding names and for somebody who thought they were invited. Free guide.",
+  "alt": "Card coming out of a green envelope with a polite message that says there is only room for partners who live together."
+ },
+ {
+  "id": "bp4",
+  "dia": 17,
+  "tema": "dinero",
+  "pagina": "which-paycheck-pays-it/",
+  "img": "bp4.png",
+  "titulo": "Rent due before payday? Which paycheck should cover it",
+  "texto": "Rent is due on the 1st and you get paid on the 2nd, so the paycheck before it has to cover it. Type your paydays and up to 8 bills on this free page and see which check pays each one. No sign-up. For planning only, not financial advice.",
+  "alt": "Two desk calendars: rent due on the 1st, in yellow, and payday on the 2nd, in green."
+ },
+ {
+  "id": "rl5",
+  "dia": 17,
+  "tema": "reventa",
+  "pagina": "resale-ledger/",
+  "img": "rl5.png",
+  "titulo": "Thrift store flipping: the most to pay before you buy",
+  "texto": "You think it will sell for $25 on eBay, postage is $6.50 and you want to keep $8. The Resale Ledger takes off the fee and a $0.60 mailer too, and gives you the limit: $5.83. The tag says $5.99. For Excel and Google Sheets, $29. Example with estimated US fees. Not affiliated with eBay.",
+  "alt": "Real sheet with a sale price of $25, postage of $6.50 and a profit of $8, and the answer: pay no more than $5.83. A tag reads $5.99."
+ },
+ {
+  "id": "hw5",
+  "dia": 18,
+  "tema": "boda",
+  "pagina": "headcount-wedding-planner/",
+  "img": "hw5.png",
+  "titulo": "Wedding seating chart maker: drag each guest to a table",
+  "texto": "Drop a name on a table and see right away if it is full or has one too many. The seating map runs in the browser of your computer, with no account. It comes with Headcount Wedding Planner for Excel and Google Sheets, $29. Names are made up.",
+  "alt": "Real seating map screen with the name Mona Ellison being dragged to Table 2, which shows one too many. Made-up names."
+ },
+ {
+  "id": "bp5",
+  "dia": 18,
+  "tema": "dinero",
+  "pagina": "bills-by-payday/",
+  "img": "bp5.png",
+  "titulo": "Cash flow spreadsheet for home: see your lowest balance coming",
+  "texto": "Type today’s balance and the chart takes each bill on its day for the next 60 days. In this example it touches $229 on February 11, $71 under the lowest balance the household is OK with. Bills by Payday for Excel and Google Sheets, $19, one payment.",
+  "alt": "Real chart from the spreadsheet with the balance falling to $229 on February 11, below a dashed line. Made-up household."
+ },
+ {
+  "id": "rl6",
+  "dia": 19,
+  "tema": "reventa",
+  "pagina": "resale-profit-calculator/",
+  "img": "rl6.png",
+  "titulo": "Poshmark fee calculator: what you get from a $12 sale",
+  "texto": "Up to $15 the fee is a flat $2.95, so a $12 sale pays you $9.05. Above $15 it is 20% of the price. Take off what you paid for the item and see what is left in the free calculator. US rates read December 30, 2026. Fees change. Not affiliated with Poshmark.",
+  "alt": "Illustrated green blouse on a hanger with a tag that reads Sold, $12."
+ },
+ {
+  "id": "hw6",
+  "dia": 19,
+  "tema": "boda",
+  "pagina": "one-more-guest/",
+  "img": "hw6.png",
+  "titulo": "Wedding cost calculator: what ten fewer guests saves",
+  "texto": "Going from 110 guests to 100 gives back $2,042.40 in this example: ten seats, a whole table and five invitations. Type your caterer’s prices in the free calculator and move the number up or down. No sign-up. Prices are made up.",
+  "alt": "Real calculator result: $2,042.40 back with ten fewer guests, 110 down to 100, with the three amounts that add up to it."
+ },
+ {
+  "id": "bp6",
+  "dia": 20,
+  "tema": "dinero",
+  "pagina": "monthly-bills-paid-biweekly/",
+  "img": "bp6.png",
+  "titulo": "Biweekly budget example: why one paycheck runs out first",
+  "texto": "The same $1,900 leaves $485 on the payday that covers rent and $1,230 on the next one. A free guide to matching monthly bills to a two-week paycheck, with a plan to copy into Excel or Google Sheets. Made-up household. Not financial advice.",
+  "alt": "Two glass jars of coins: $485 left from the January 22 paycheck, when rent is due, and $1,230 left from February 5."
+ },
+ {
+  "id": "rl7",
+  "dia": 20,
+  "tema": "reventa",
+  "pagina": "track-reselling-profit/",
+  "img": "rl7.png",
+  "titulo": "Reseller inventory spreadsheet, free: the columns to copy",
+  "texto": "The day you buy it: date, store and what you paid. The day you list it: site, date and shelf. The day it sells: price, fee, postage and box. Copy the columns into Excel or Google Sheets and the last one works out what you kept. Free, no sign-up.",
+  "alt": "Cardboard box with a shipping label that lists what to write down when you buy, list and sell an item."
+ },
+ {
+  "id": "hw7",
+  "dia": 20,
+  "tema": "boda",
+  "pagina": "wedding-cost-per-guest/",
+  "img": "hw7.png",
+  "titulo": "Wedding venue food and beverage minimum, explained with a cake",
+  "texto": "80 guests at $110 is $8,800. Cut to 70 and the food comes to $7,700, but with an $8,500 minimum you still pay $8,500. Ten fewer guests save $300 on that line, not $1,100. Free guide with the questions to ask your caterer. Made-up quote.",
+  "alt": "Illustrated three-tier wedding cake with one thin slice taken out, marked $300."
+ },
+ {
+  "id": "bp7",
+  "dia": 21,
+  "tema": "dinero",
+  "pagina": "paycheck-calendar-2027/",
+  "img": "bp7.png",
+  "titulo": "Payday on a holiday: do you get paid before or after?",
+  "texto": "When a payday falls on a bank holiday, the money may arrive the business day before. That can move a paycheck into another month, so check with your employer. Look up your 2027 paydays on the free calendar, with a PDF to print.",
+  "alt": "Illustrated bank with four columns and a yellow sign on the door that reads Closed for the holiday."
+ },
+ {
+  "id": "rl8",
+  "dia": 21,
+  "tema": "reventa",
+  "pagina": "resale-profit-calculator/",
+  "img": "rl8.png",
+  "titulo": "eBay fee calculator: why the fee is more than 13.6% of your price",
+  "texto": "The percentage applies to everything the buyer paid, sales tax included. On a $38 jacket with 8% tax that is $41.04, and the fee is $5.98. Try your own sale in the free calculator. US estimate for most categories, rates read December 30, 2026. Not affiliated with eBay.",
+  "alt": "Illustrated green calculator that shows a fee of $5.98 on a $38 jacket."
+ },
+ {
+  "id": "hw8",
+  "dia": 22,
+  "tema": "boda",
+  "pagina": "headcount-wedding-planner/",
+  "img": "hw8.png",
+  "titulo": "Wedding budget spreadsheet by guest count: 90, 100, 110 or 120",
+  "texto": "See the total for ten fewer or ten more before you promise a seat. In this example 110 guests cost $36,766 and 120 cost $38,809, which is $809 over the couple’s limit. Headcount Wedding Planner for Excel and Google Sheets, $29. Prices are made up.",
+  "alt": "Real sheet with the wedding total for 90, 100, 109, 110, 111 and 120 guests, and a note: $809 over the $38,000 limit."
+ },
+ {
+  "id": "bp8",
+  "dia": 22,
+  "tema": "dinero",
+  "pagina": "monthly-bills-paid-biweekly/",
+  "img": "bp8.png",
+  "titulo": "How to split rent between two paychecks",
+  "texto": "Set aside $372.50 on the roomy payday and the next check only needs $877.50 for the $1,250 rent. Your landlord still gets one payment. Free guide with the steps and a plan to copy. Example amounts, paid every two weeks. Not financial advice.",
+  "alt": "Illustrated house marked $1,250 and split in two parts: $372.50 from the February 5 paycheck and $877.50 from February 19."
+ },
+ {
+  "id": "rl9",
+  "dia": 23,
+  "tema": "reventa",
+  "pagina": "resale-ledger/",
+  "img": "rl9.png",
+  "titulo": "Reseller bookkeeping spreadsheet: your whole year on one page",
+  "texto": "Sales, refunds, fees, postage and what the items cost, added up as you go. In this made-up shop, $1,100.40 in sales left $393.80 from the items, before supplies and other expenses. The Resale Ledger for Excel and Google Sheets, $29. Not tax advice.",
+  "alt": "Real year-end sheet for a made-up shop: gross sales of $1,100.40, seven kinds of costs, and $393.80 kept from items."
+ },
+ {
+  "id": "hw9",
+  "dia": 23,
+  "tema": "boda",
+  "pagina": "one-more-guest/",
+  "img": "hw9.png",
+  "titulo": "Wedding catering service charge vs gratuity: ask who gets it",
+  "texto": "A service charge is not always the tip. In some places it goes to the staff, in others the company keeps it. Ask your caterer before you add a tip on top, then see what each guest costs in the free calculator. Example rates in the picture.",
+  "alt": "Open bill folder with the line Service charge, 22%, $29.26 highlighted, and a red question mark next to Tip."
+ },
+ {
+  "id": "bp9",
+  "dia": 24,
+  "tema": "dinero",
+  "pagina": "bills-by-payday/",
+  "img": "bp9.png",
+  "titulo": "Paycheck budget template: spot the tight paydays early",
+  "texto": "Every payday of the year on one list, with what each one leaves. In this example February 15 leaves $155 for 11 days, and you can see it from January, while there is time to move a bill. Bills by Payday for Excel and Google Sheets, $19, one payment.",
+  "alt": "Real spreadsheet list of paydays from January to April 2027, with February 15 outlined: $155 left for 11 days, marked tight. Made-up household."
+ },
+ {
+  "id": "rl10",
+  "dia": 12,
+  "tema": "reventa",
+  "pagina": "1099-k-for-resellers/",
+  "img": "rl10.png",
+  "titulo": "1099-K for eBay and Poshmark sellers: why it’s too high",
+  "texto": "The 1099-K shows everything buyers paid, before fees, postage, refunds and what each item cost you. See how one shop’s $1,100.40 came down to $393.80, and copy a sheet to check your own form. Free, for the U.S. Not tax advice.",
+  "alt": "Bar of $1,100.40 split into refunds, fees and ads, postage and boxes, what the items cost, and $393.80 left for the seller."
+ },
+ {
+  "id": "hw10",
+  "dia": 13,
+  "tema": "boda",
+  "pagina": "wedding-guest-list-template/",
+  "img": "hw10.png",
+  "titulo": "Wedding guest list template to start before you book a venue",
+  "texto": "Every venue asks how many. Copy this free guest list into Google Sheets or Excel, mark each name yes, maybe or no, and it counts your low number, your high number and your households. With a message to send the venue.",
+  "alt": "Round table set for ten seen from above. Seven chairs are filled and three are marked with a question mark. The table reads 80, the yeses, and 110, and maybes."
  }
 ]
