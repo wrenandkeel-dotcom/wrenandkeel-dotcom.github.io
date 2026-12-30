@@ -118,15 +118,19 @@ page("privacy/","Privacy | Wren & Keel","What this site does and does not collec
  '<main class="w s"><h2>The free sheets</h2><p>What you type stays in your browser. It is not sent to us or to anyone else. If you check “Remember what I type on this device”, it is saved in this browser until you untick the box or clear the sheet. Do not use that option on a shared computer.</p><h2 style="margin-top:40px">This site</h2><p>We set no cookies and run no advertising or analytics scripts. The site is hosted by GitHub Pages, which records visitor IP addresses for security, as described in GitHub’s privacy statement.</p><h2 style="margin-top:40px">Buying</h2><p>Purchases are handled by Gumroad, which is the seller of record. Gumroad collects what it needs to take payment and shares your email address with us so that we can help with your order. If you buy from us, Gumroad takes the payment and stores your email address. We use it to help with your order and to send occasional updates. We never see your card number. Every email has an unsubscribe link.</p></main>')
 page("404.html","Page not found | Wren & Keel","This page does not exist.",'<div style="padding-block:28px 72px"><h1>Nothing here</h1><p class="lead">The page moved or never existed. <a href="/">Go to the free sheets</a>.</p></div>',"<main></main>",index=False)
 # Feed: Pinterest reads it once a day. Only items whose date has arrived.
-now=dt.datetime.now(dt.timezone.utc); start=dt.date.fromisoformat(C["inicio"]) if C.get("inicio") else None; it=""; n=0
+now=dt.datetime.now(dt.timezone.utc); start=dt.date.fromisoformat(C["inicio"]) if C.get("inicio") else None; it=""; TEM={"dinero":("budget","Budget by paycheck"),"boda":("wedding","Wedding budget and guest list"),"reventa":("reselling","Reselling profit and fees")}; IT={k:"" for k in TEM}; n=0
 for p in P:
     img=O/"pins"/p["img"]; assert img.exists(),p["img"]; assert (O/p["pagina"]/"index.html").exists(),p; assert len(p["titulo"])<=100 and len(p["texto"])<=500
     if not start: continue
     d=dt.datetime.combine(start+dt.timedelta(p["dia"]),dt.time(3),dt.timezone.utc)
     if d>now: continue
     link=f'{U}/{p["pagina"]}?p={p["id"]}'; n+=1
-    it+=f'<item><title>{e(p["titulo"])}</title><link>{e(link)}</link><guid isPermaLink="false">{p["id"]}</guid><pubDate>{format_datetime(d)}</pubDate><description>{e(p["texto"])}</description><enclosure url="{U}/pins/{p["img"]}" length="{img.stat().st_size}" type="image/png"/></item>\n'
+    x=f'<item><title>{e(p["titulo"])}</title><link>{e(link)}</link><guid isPermaLink="false">{p["id"]}</guid><pubDate>{format_datetime(d)}</pubDate><description>{e(p["texto"])}</description><enclosure url="{U}/pins/{p["img"]}" length="{img.stat().st_size}" type="image/png"/></item>\n'
+    if p.get("tema"): IT[p["tema"]]+=x
+    else: it+=x
 (O/"feed.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Wren &amp; Keel</title><link>{U}/</link><description>One-page sheets for whoever steps in</description><language>en</language>\n{it}</channel></rss>\n',"utf8")
+for k,(f,t) in TEM.items():  # un canal por tablero de Pinterest
+    (O/f"feed-{f}.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Wren &amp; Keel: {t}</title><link>{U}/</link><description>{t}</description><language>en</language>\n{IT[k]}</channel></rss>\n',"utf8")
 mod=lambda u:C["mod"].get(u[len(U)+1:].strip("/"),C["mod"]["*"])  # real edit dates, set by hand in config.json
 sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(f"<url><loc>{u}</loc><lastmod>{mod(u)}</lastmod></url>" for u in urls)+"\n</urlset>\n"
 (O/"sitemap.xml").write_text(sm,"utf8"); (O/"pages.xml").write_text(sm,"utf8")

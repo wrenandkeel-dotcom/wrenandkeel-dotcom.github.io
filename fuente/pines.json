@@ -796,5 +796,95 @@
   "titulo": "Emergency binder template for Excel and Google Sheets: what is inside",
   "texto": "A workbook with 15 sheets, a filled-in example, 16 pages to print and cards for the wallet and the fridge. Household Handover costs $29, one payment in US dollars, for one household.",
   "alt": "Price tag of $29 next to the Household Handover cover, above a list of the four things included."
+ },
+ {
+  "id": "bp1",
+  "dia": 8,
+  "tema": "dinero",
+  "pagina": "paycheck-calendar-2027/",
+  "img": "bp1.png",
+  "titulo": "2027 paycheck calendar: which months have three paychecks?",
+  "texto": "Paid every other Friday? Two or three months in 2027 bring a third paycheck, and they depend on your first payday. Find yours on this free page, no sign-up.",
+  "alt": "January 2027 calendar with paydays on the 1st, 15th and 29th."
+ },
+ {
+  "id": "hw1",
+  "dia": 8,
+  "tema": "boda",
+  "pagina": "one-more-guest/",
+  "img": "hw1.png",
+  "titulo": "Wedding cost per guest: what the menu price leaves out",
+  "texto": "The menu says $133. Add plates, tax and the service charge and the same guest is $189. Put your own numbers in the free calculator. Example rates in the picture.",
+  "alt": "Breakdown of a $133 dinner that becomes $189.24 per guest with rentals, tax and service charge."
+ },
+ {
+  "id": "rl1",
+  "dia": 8,
+  "tema": "reventa",
+  "pagina": "resale-profit-calculator/",
+  "img": "rl1.png",
+  "titulo": "Reseller profit calculator: bought for $5, sold for $20",
+  "texto": "After the eBay fee, free shipping, the box and what you paid, $4.56 is left. Try your own sale in the free calculator. Example with 8% sales tax.",
+  "alt": "Receipt showing a $20 sale minus fee, shipping, box and cost, with $4.56 kept."
+ },
+ {
+  "id": "bp2",
+  "dia": 11,
+  "tema": "dinero",
+  "pagina": "monthly-bills-paid-biweekly/",
+  "img": "bp2.png",
+  "titulo": "How to budget a bill that comes every six months, paid biweekly",
+  "texto": "A $720 car insurance bill is about $55 from each of the 13 paydays before it is due. A free guide to monthly and yearly bills on a two-week paycheck. Example amounts.",
+  "alt": "Thirteen envelopes that add up to $720."
+ },
+ {
+  "id": "hw2",
+  "dia": 12,
+  "tema": "boda",
+  "pagina": "headcount-wedding-planner/",
+  "img": "hw2.png",
+  "titulo": "Wedding guest list and budget spreadsheet: guest 111 costs $304",
+  "texto": "Eleven tables of ten are full, so one more person needs a meal and a whole new table. Headcount Wedding Planner shows it before you send the invitations. Excel and Google Sheets, $29. Example amounts.",
+  "alt": "Eleven full round tables and one new table with a single guest."
+ },
+ {
+  "id": "rl2",
+  "dia": 13,
+  "tema": "reventa",
+  "pagina": "track-reselling-profit/",
+  "img": "rl2.png",
+  "titulo": "Poshmark, eBay, Etsy, Mercari and Depop fees on the same $38 jacket",
+  "texto": "What each app takes from one $38 sale, from $1.80 to $7.60, and how to keep track of what is left. US estimates with 8% sales tax and no shipping charged. Fees change. Not affiliated with these companies.",
+  "alt": "Bar chart of the fee each of five apps takes from a $38 jacket."
+ },
+ {
+  "id": "bp3",
+  "dia": 14,
+  "tema": "dinero",
+  "pagina": "bills-by-payday/",
+  "img": "bp3.png",
+  "titulo": "Budget by paycheck spreadsheet: which paycheck pays which bill?",
+  "texto": "Match each bill to a payday once and see what is left until the next one. Bills by Payday works in Excel and Google Sheets, $19, one payment. Example dates.",
+  "alt": "Three paydays in January 2027 with the bills each one covers."
+ },
+ {
+  "id": "hw3",
+  "dia": 15,
+  "tema": "boda",
+  "pagina": "headcount-wedding-planner/",
+  "img": "hw3.png",
+  "titulo": "How to cut the wedding guest list without a fight",
+  "texto": "Each of you scores the list from zero to ten on your own page. Then compare and talk only about the names where you disagree. Part of Headcount Wedding Planner for Excel and Google Sheets, $29. Names are made up.",
+  "alt": "Two guest lists scored separately, with one name scored 2 on one and 9 on the other."
+ },
+ {
+  "id": "rl3",
+  "dia": 16,
+  "tema": "reventa",
+  "pagina": "resale-ledger/",
+  "img": "rl3.png",
+  "titulo": "How to price items from a bulk lot or thrift box",
+  "texto": "Eight pieces from a $60 box cost $7.50 each. The Resale Ledger splits a lot across its items and tells you when it has paid for itself. Excel and Google Sheets, $29.",
+  "alt": "Eight pieces of clothing from a $60 box, each marked $7.50."
  }
 ]
