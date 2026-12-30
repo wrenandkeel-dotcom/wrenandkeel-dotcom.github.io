@@ -1,0 +1,23 @@
+{const $=i=>document.getElementById(i),c2=x=>Math.round(x*100+1e-7)/100;
+const SITES=[["eBay","eBay"],["eBay, books movies music","eBay books"],["Poshmark","Poshmark"],["Mercari","Mercari"],["Depop","Depop"],["Etsy","Etsy"],["Local or cash","Local or cash"]];
+window.fee=(s,p,ship,t)=>{const ps=p+ship,tot=ps*(1+t);if(!ps)return 0;switch(s){case 0:return c2(tot*.136+(tot<=10?.3:.4));case 1:return c2(tot*.153+(tot<=10?.3:.4));case 2:return p<=15?(p?2.95:0):c2(p*.2);case 3:return c2(ps*.1);case 4:return c2(tot*.033+.45);case 5:return c2(ps*.065+tot*.03+.45);default:return 0}};
+const num=(i,max)=>{let v=$(i).value.trim();if(/^\D*\d+,\d{1,2}$/.test(v))v=v.replace(",",".");return Math.min(max||999999,Math.max(0,parseFloat(v.replace(/[^0-9.]/g,""))||0))};
+const usd=x=>(x<0?"−":"")+"$"+Math.abs(x).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
+const still=matchMedia("(prefers-reduced-motion:reduce)");
+SITES.forEach(([n],i)=>$("site").add(new Option(n,i)));
+const row=k=>{const d=document.createElement("div");d.className="ln";d.innerHTML="<span><span></span><small></small></span><b></b>";$("lines").append(d);return d},rows={};["a","b","c","d","e","f","g"].forEach(k=>rows[k]=row(k));
+const race=SITES.map(([,n])=>{const l=document.createElement("li");l.innerHTML="<span></span><i aria-hidden=true></i><b></b>";l.firstChild.textContent=n;$("race").append(l);return l});
+const set=(k,t,small,v,first)=>{const d=rows[k],[a,b]=d.children,s=v===null;d.hidden=s;if(s)return;a.children[0].textContent=t;a.children[1].textContent=small;a.children[1].hidden=!small;const x=first?usd(v):v?"−"+usd(v):usd(0);if(b.textContent!==x){b.textContent=x;if(ready&&!still.matches){d.classList.remove("pulse");void d.offsetWidth;d.classList.add("pulse")}}d.classList.toggle("zero",!v)};
+let ready=false,shown=0,raf=0,say=0,text="";
+const roll=to=>{cancelAnimationFrame(raf);if(!ready||still.matches){shown=to;$("tv").textContent=usd(to);return}const from=shown,t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/380),e=1-Math.pow(1-k,4);shown=k<1?from+(to-from)*e:to;$("tv").textContent=usd(c2(Math.abs(shown))*(shown<-.004?-1:1));if(k<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
+const draw=()=>{const s=+$("site").value,p=num("price"),sb=num("sb"),co=num("cost"),po=num("post"),pa=num("pack"),ad=num("ads"),t=num("tax",25)/100,inn=p+sb,F=fee(s,p,sb,t),kept=c2(inn-F-co-po-pa-ad),n=SITES[s][0];
+const why=!F?"":s<2?`${s?"15.3":"13.6"}% of ${usd(c2(inn*(1+t)))}, tax included, plus ${usd(inn*(1+t)<=10?.3:.4)}`:s==2?(p<=15?"flat fee up to $15":"20% of the price"):s==3?"10% of price and shipping":s==4?`3.3% of ${usd(c2(inn*(1+t)))}, tax included, plus $0.45`:"6.5% + 3% with tax + $0.45";
+$("h").textContent=s==6?"Sold locally":"Sold on "+n;set("a","Sale price","",p,1);set("b","Shipping the buyer paid","",sb||null,1);set("c",s==6?"Fee":SITES[s][1]+" fee",why,F);set("d","Postage","",po);set("e","Packaging","",pa);set("f","Ads or promo","",ad||null);set("g","What you paid for it","",co);
+$("slip").classList.toggle("loss",kept<0);$("tl").textContent=kept<0?"You lost":"You kept";roll(kept<0?-kept:kept);const pc=inn?kept/inn:0;$("bar").style.setProperty("--k",Math.max(0,Math.min(1,pc)));$("l1").textContent=kept>0?`Yours: ${Math.round(pc*100)}%`:"Nothing left";$("l2").textContent=inn?`Gone: ${Math.round(Math.max(0,100-Math.max(0,pc)*100))}%`:"";
+$("say").textContent=!inn?"Type a sale price to begin.":kept<0?"This one cost you money.":co?`That's ${usd(kept)} on top of the ${usd(co)} you got back.`:"";
+const each=SITES.map((_,i)=>c2(inn-fee(i,p,sb,t)-co-po-pa-ad)),mx=Math.max(.01,...each);race.forEach((l,i)=>{l.classList.toggle("on",i==s);l.children[1].style.setProperty("--k",Math.max(0,each[i]/mx));l.children[2].textContent=usd(each[i])});
+text=`${n}: sold for ${usd(p)}${sb?" + "+usd(sb)+" shipping":""}\nFee −${usd(F)}\nPostage −${usd(po)}\nPackaging −${usd(pa)}${ad?"\nAds −"+usd(ad):""}\nCost −${usd(co)}\n${kept<0?"Lost":"Kept"} ${usd(Math.abs(kept))}`;
+clearTimeout(say);if(ready)say=setTimeout(()=>$("vivo").textContent=`${kept<0?"You lost":"You kept"} ${usd(Math.abs(kept))}. The fee was ${usd(F)}.`,700)};
+document.querySelector("form").addEventListener("input",draw);document.querySelectorAll("form input").forEach(i=>i.addEventListener("focus",()=>i.select()));
+$("copy").onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(text)}catch{ok=false}$("copy").textContent=ok?"Copied":"Copy didn't work";setTimeout(()=>$("copy").textContent="Copy this receipt",1800)};
+draw();ready=true}
