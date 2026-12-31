@@ -1277,5 +1277,85 @@
   "titulo": "Caregiver schedule for siblings: one rule when someone can’t come",
   "texto": "Agree on it now: whoever can’t come finds the swap and tells the group. It keeps the same person from filling every gap. Then set up the turns for weekends and holidays with this free visit schedule maker and send the link to your family. Names are an example.",
   "alt": "White fridge with a calendar card where Ben is crossed out and Ana is written in, and a yellow note: You find the swap. Then tell the group."
+ },
+ {
+  "id": "rl13",
+  "dia": 37,
+  "tema": "reventa",
+  "pagina": "track-reselling-profit/",
+  "img": "rl13.png",
+  "titulo": "Reseller profit per item: the $22 sale that beat a $48 coat",
+  "texto": "Sort your sales by price and the coat wins. Sort them by what you kept and the sewing patterns do, because they cost $2 and fit in a mailer. Copy the free columns into Excel or Google Sheets and write down the fee, the postage and the cost of each item. Made-up shop.",
+  "alt": "Two columns drawn to scale. Winter coat, sold $48, $10.25 kept. Sewing patterns, sold $22, $11.12 kept."
+ },
+ {
+  "id": "rl14",
+  "dia": 43,
+  "tema": "reventa",
+  "pagina": "resale-ledger/",
+  "img": "rl14.png",
+  "titulo": "Reseller spreadsheet for bulk lots: did the box pay for itself?",
+  "texto": "You paid one price for a whole box of clothes. The Resale Ledger shares that cost across the pieces and shows how much each lot has earned back so far. A spreadsheet for Excel and Google Sheets, one payment of $29. The shop in the picture and its numbers are made up.",
+  "alt": "Two cardboard boxes and a bag, each with a bar. Women’s tops, paid $60, $87.08 back. Kitchen things, paid $45, $61.42 back. Kids’ clothes, paid $24, $6.40 back so far."
+ },
+ {
+  "id": "rl15",
+  "dia": 41,
+  "tema": "reventa",
+  "pagina": "1099-k-for-resellers/",
+  "img": "rl15.png",
+  "titulo": "No 1099-K from eBay or Poshmark by January 31? What to know",
+  "texto": "Sites have to send it only when they paid you more than $20,000 and you had more than 200 sales in the year, though some send it below that. No form doesn’t mean nothing to report. See what the number on it includes and copy a free sheet to check it. U.S. federal rule, not tax advice.",
+  "alt": "Tear-off calendar page for Sunday, January 31, 2027, with an envelope in front of it marked with a question mark."
+ },
+ {
+  "id": "hw18",
+  "dia": 38,
+  "tema": "boda",
+  "pagina": "wedding-cost-per-guest/",
+  "img": "hw18.png",
+  "titulo": "How to tell someone they’re not invited to the wedding: a message to copy",
+  "texto": "A friend thought they were on the list and they aren’t. Tell them yourself, say why in one line, and offer a plan for the two of you. The page also has a message for parents who keep adding names and one for the friend who asks for a plus-one.",
+  "alt": "Phone with a message to a friend: I should have told you sooner. We’re keeping the wedding small and couldn’t invite everyone we care about. I’d really like to celebrate with you. Can we have dinner next month?"
+ },
+ {
+  "id": "hw19",
+  "dia": 42,
+  "tema": "boda",
+  "pagina": "wedding-tables-by-guest-count/",
+  "img": "hw19.png",
+  "titulo": "Wedding reception table checklist: 6 tables besides the guest tables",
+  "texto": "Cake, gifts, name cards, bar, the DJ or band’s gear, and a buffet if you have one. They take up floor too, so count them before you ask a venue if the room fits. The free chart shows how many guest tables you need for 50 to 250 people, with tablecloth sizes and what to ask the venue.",
+  "alt": "Floor plan with six tables: cake, gifts, name cards, buffet, bar, and DJ or band."
+ },
+ {
+  "id": "hw20",
+  "dia": 46,
+  "tema": "boda",
+  "pagina": "wedding-tables-by-guest-count/",
+  "img": "hw20.png",
+  "titulo": "How far apart should round tables be at a wedding? Leave about 5 feet",
+  "texto": "People push their chairs back, and someone has to get past with a tray. Leave about five feet between round tables, then check with the venue that all your tables still fit with the dance floor in place. Free chart with tables for 50 to 250 guests and a message to copy.",
+  "alt": "Two round tables with gold chairs seen from above, with an arrow between them that reads 5 feet."
+ },
+ {
+  "id": "bp12",
+  "dia": 39,
+  "tema": "dinero",
+  "pagina": "monthly-bills-paid-biweekly/",
+  "img": "bp12.png",
+  "titulo": "Three-paycheck month: check what the third paycheck has to cover first",
+  "texto": "This made-up household gets paid on April 2, 16 and 30. The last check looks like extra money, but May’s rent comes out of it and leaves $185. Before you spend a third paycheck, look at what is due before the next one. Free plan to copy into Excel or Google Sheets.",
+  "alt": "Three paychecks. April 2 leaves $1,295 and April 16 leaves $1,670. April 30, which pays May’s rent, leaves $185."
+ },
+ {
+  "id": "bp13",
+  "dia": 44,
+  "tema": "dinero",
+  "pagina": "monthly-bills-paid-biweekly/",
+  "img": "bp13.png",
+  "titulo": "Rent and car payment due the same week? Ask to move one due date",
+  "texto": "Some companies will change a due date if you ask. First, match each bill to the paycheck before it and mark any payday that has rent and another large bill. That second company is the one to call. Free plan to copy, for people paid every two weeks. Example dates. For planning only.",
+  "alt": "February calendar with rent and car payment due the same week. An arrow moves the car payment to later in the month."
  }
 ]
