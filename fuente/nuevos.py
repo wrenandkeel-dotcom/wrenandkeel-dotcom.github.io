@@ -63,6 +63,7 @@ def cruces(NV,G,PROMO,prod,H,TOOLS):  # only where the reader of that page has t
     if "bills-by-payday" in NV:
         M=medidas()["img"]; libre='<p class="mini"><a href="/which-paycheck-pays-it/">Try it with your own bills first, free</a></p><p class="mini"><a href="/'+GUIA["bills-by-payday"]["ruta"]+'/">'+GUIA["bills-by-payday"]["nota"]+'</a></p>'
         G["paycheck-calendar-2027"]["cierre"]=prod("3","Now see which bills each paycheck has to cover","Put your paydays and bills in once. Bills by Payday matches them for the whole year, marks the months with an extra check and shows what is left after each one.",("bbp-months",tuple(M["bbp-months"])),"Months sheet: January, July and December marked Extra paycheck, from the filled-in example",libre)
+        if "27-paychecks-in-2027" in G: G["27-paychecks-in-2027"]["cierre"]=prod("3","See the year with your own paydays","Type your first payday, your pay and your bills. Bills by Payday lays out every check of the year, marks the months with an extra one and shows what is left after the bills.",("bbp-months",tuple(M["bbp-months"])),"Months sheet: January, July and December marked Extra paycheck, from the filled-in example",libre)
         PROMO["yearly-household-bills-and-renewals"]=PROMO["yearly-household-bills-and-renewals"].replace("</p></div><div class=\"shot\">",'</p><p class="mini"><a href="/bills-by-payday/">Paid every week or two? Bills by Payday sets a little aside from each check</a></p></div><div class="shot">')
 def reglas(s):
     out=[]; n=a=0

@@ -117,6 +117,20 @@
   "boton": "<a class=\"btn\" href=\"/paycheck-calendar-2027/Paycheck-Calendar-2027.pdf\">Download the calendar (PDF)</a>",
   "cierre": "<section class=\"hand\"><div class=\"w s two\"><div><h2>A bill that comes once a year can take the whole third check</h2></div><div><p>List the yearly ones before they arrive: insurance, registrations, property tax, memberships. The checklist is free and takes a few minutes.</p><p style=\"margin-top:22px\"><a class=\"btn\" style=\"background:var(--spruce);color:#fff\" href=\"/yearly-household-bills-and-renewals/\">See the yearly bills</a></p></div></div></section>"
  },
+ "27-paychecks-in-2027": {
+  "title": "27 Paychecks in 2027? How to Tell, and What Changes",
+  "desc": "Paid every two weeks? See if 2027 brings you 27 paychecks, why your check may be smaller, and what to ask payroll about insurance and retirement deductions.",
+  "h1": "27 paychecks in 2027: do you get the extra one?",
+  "lead": "It depends on your January 1 check. Here’s how to tell, and why each check could be a little smaller.",
+  "row": "How to tell, and what to check on your first stub",
+  "img": "e01.png",
+  "cta": "home",
+  "boton": "<a class=\"btn\" href=\"/paycheck-calendar-2027/\">See your three-paycheck months</a>",
+  "fin": "<script src=\"/guias.js\"></script>",
+  "extra": {
+   "css": "<link rel=\"stylesheet\" href=\"/estilo.css\"><link rel=\"stylesheet\" href=\"/guias.css\">"
+  }
+ },
  "1099-k-for-resellers": {
   "title": "1099-K for Resellers: Why It Shows More Than You Made (2027)",
   "desc": "Your 1099-K from eBay or Poshmark counts fees, postage and refunds as if you kept them. See what the number means and check it against your own list.",
